@@ -29,7 +29,7 @@
 <button id="panelBtn" class="fab" aria-expanded="false" aria-controls="panel">Channels</button>
 <aside id="panel" class="panel" hidden>
   <div class="panel-head">
-    <h2>Your channels</h2>
+    <h2>Channels and AI</h2>
     <button id="panelClose" class="icon" aria-label="Close">×</button>
   </div>
   <ul id="chList" class="chlist"></ul>
@@ -39,6 +39,33 @@
   </form>
   <p class="hint" id="pendingNote"></p>
   <button id="saveBtn" class="primary" hidden>Save changes</button>
+  <details id="aiBox" class="ai">
+    <summary>AI summaries: <span id="aiState">off</span></summary>
+    <p class="hint">Pick your AI service and paste your own API key. It stays in this browser and is sent only to that service. Summaries are saved on this device.</p>
+    <label class="field">Service
+      <select id="aiProvider">
+        <option value="">Off</option>
+        <option value="claude">Claude (Anthropic)</option>
+        <option value="gemini">Gemini (Google)</option>
+        <option value="openai">ChatGPT (OpenAI)</option>
+      </select>
+    </label>
+    <label class="field">API key
+      <input id="aiKey" type="password" autocomplete="off" placeholder="Paste your key">
+    </label>
+    <p class="hint" id="aiKeyLink"></p>
+    <label class="field">Model
+      <input id="aiModel" type="text" autocomplete="off" spellcheck="false">
+    </label>
+    <label class="field">Summary language
+      <select id="aiLang">
+        <option>English</option>
+        <option>Traditional Chinese</option>
+      </select>
+    </label>
+    <button id="aiSave" class="primary" type="button">Save and test</button>
+    <p class="hint" id="aiMsg" role="status"></p>
+  </details>
   <details id="tokenBox">
     <summary>GitHub key for saving</summary>
     <p class="hint">Saving writes your channel list to your GitHub repo. Create a fine-grained token with access to this repo only and the <b>Contents: Read and write</b> permission, then paste it here. It stays in this browser.</p>

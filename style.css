@@ -69,3 +69,8 @@ details summary{cursor:pointer;min-height:32px;font-weight:500}
 .desc{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:var(--mute)}
 .close{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.6);color:#fff}
 @media(prefers-reduced-motion:no-preference){.card .thumb img{transition:transform .25s}.card:hover .thumb img{transform:scale(1.04)}}
+.field{display:block;font-size:14px;font-weight:500;margin:8px 0}
+.field input,.field select{display:block;width:100%;min-height:44px;margin-top:4px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.ai{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 0;margin:10px 0}
+#aiState{color:var(--acc)}
+.summary i{color:var(--mute)}

@@ -22,6 +22,85 @@ let filter = store.get('td.channel', 'all');
 let seen = new Set(store.get('td.seen', []));
 let current = null;
 
+// ---------- AI summaries with the viewer's own key ----------
+const PROVIDERS = {
+  claude: { model: 'claude-haiku-5-5', keyUrl: 'https://console.anthropic.com/settings/keys', keyName: 'Anthropic Console' },
+  gemini: { model: 'gemini-3.5-flash-lite', keyUrl: 'https://aistudio.google.com/apikey', keyName: 'Google AI Studio' },
+  openai: { model: 'gpt-6-luna', keyUrl: 'https://platform.openai.com/api-keys', keyName: 'OpenAI Platform' },
+};
+let ai = store.get('td.ai', { provider: '', keys: {}, models: {}, lang: 'English' });
+let cache = store.get('td.sums', {});
+const busy = new Set();
+let queue = [], running = false;
+
+function prompt(v) {
+  return `Summarize this YouTube video for a viewer deciding whether to watch it. Write 2 to 3 plain sentences in ${ai.lang || 'English'} on what it covers and the key takeaway. Use only the information given; if it is thin, say what the video is about in one sentence. No preamble.\n\nChannel: ${v.channel}\nTitle: ${v.title}\nDescription:\n${v.description || '(none)'}`;
+}
+
+async function callAI(text) {
+  const p = ai.provider, key = ai.keys[p], model = ai.models[p] || PROVIDERS[p].model;
+  let res, out;
+  if (p === 'claude') {
+    res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true', 'content-type': 'application/json' },
+      body: JSON.stringify({ model, max_tokens: 400, messages: [{ role: 'user', content: text }] }),
+    });
+    out = r => r.content.filter(b => b.type === 'text').map(b => b.text).join('');
+  } else if (p === 'gemini') {
+    res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+      method: 'POST',
+      headers: { 'x-goog-api-key': key, 'content-type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text }] }] }),
+    });
+    out = r => (r.candidates?.[0]?.content?.parts || []).map(x => x.text || '').join('');
+  } else {
+    res = await fetch('https://api.openai.com/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model, messages: [{ role: 'user', content: text }] }),
+    });
+    out = r => r.choices?.[0]?.message?.content || '';
+  }
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.error?.message || `HTTP ${res.status}`);
+  return out(body).trim();
+}
+
+const aiReady = () => ai.provider && ai.keys[ai.provider];
+function want(videos) {
+  if (!aiReady()) return;
+  for (const v of videos) if (!sumOf(v) && !busy.has(v.id) && !queue.includes(v)) queue.push(v);
+  pump();
+}
+async function pump() {
+  if (running) return;
+  running = true;
+  while (queue.length && aiReady()) {
+    const v = queue.shift();
+    busy.add(v.id); paint(v.id);
+    try { cache[v.id] = await callAI(prompt(v)); store.set('td.sums', cache); }
+    catch (e) { $('aiMsg').textContent = `Summary failed: ${e.message}`; queue = []; }
+    busy.delete(v.id); paint(v.id);
+  }
+  running = false;
+}
+function paint(id) {
+  const v = data.videos.find(x => x.id === id); if (!v) return;
+  const el = document.querySelector(`.card[data-id="${CSS.escape(id)}"] .summary`) || ($('hero').dataset.id === id && $('hero').querySelector('.summary'));
+  if (el) el.innerHTML = summaryHtml(v);
+  if (current?.id === id) $('pSummary').innerHTML = summaryHtml(v);
+}
+
+function showAI() {
+  const p = $('aiProvider').value;
+  $('aiKey').value = ai.keys[p] || '';
+  $('aiKey').disabled = $('aiModel').disabled = !p;
+  $('aiModel').value = p ? (ai.models[p] || PROVIDERS[p].model) : '';
+  $('aiKeyLink').innerHTML = p ? `Get a key at <a href="${PROVIDERS[p].keyUrl}" target="_blank" rel="noopener">${PROVIDERS[p].keyName}</a>.` : '';
+  $('aiState').textContent = aiReady() ? { claude: 'Claude', gemini: 'Gemini', openai: 'ChatGPT' }[ai.provider] : 'off';
+}
+
 const ago = iso => {
   const s = (Date.now() - new Date(iso)) / 1000;
   const u = [[31536000, 'year'], [2592000, 'month'], [604800, 'week'], [86400, 'day'], [3600, 'hour'], [60, 'minute']];
@@ -30,7 +109,8 @@ const ago = iso => {
 };
 const views = n => !n ? '' : n >= 1e6 ? `${(n / 1e6).toFixed(1)}M views` : n >= 1e3 ? `${Math.round(n / 1e3)}K views` : `${n} views`;
 const thumb = id => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
-const summaryHtml = v => v.summary ? `<b>AI summary</b> · ${esc(v.summary)}` : '';
+const sumOf = v => (ai.lang !== 'English' && aiReady()) ? (cache[v.id] || '') : (v.summary || cache[v.id] || '');
+const summaryHtml = v => sumOf(v) ? `<b>AI summary</b> · ${esc(sumOf(v))}` : (busy.has(v.id) ? '<i>Summarizing…</i>' : '');
 
 async function load() {
   try {
@@ -54,7 +134,7 @@ function visible() {
     ids.has(v.channelId) &&
     (filter === 'all' || v.channelId === filter) &&
     (shorts || !v.short) &&
-    (!q || `${v.title} ${v.summary} ${v.channel}`.toLowerCase().includes(q)));
+    (!q || `${v.title} ${sumOf(v)} ${v.channel}`.toLowerCase().includes(q)));
 }
 
 function render() {
@@ -83,6 +163,7 @@ function render() {
       <p class="summary">${summaryHtml(v)}</p>
     </article>`).join('') || (top ? '' : '<p class="empty">No videos match.</p>');
 
+  want(list.slice(0, 13));
   $('status').textContent = data.updated ? `${list.length} videos · refreshed ${ago(data.updated)}` : '';
 }
 
@@ -98,6 +179,7 @@ function open(id) {
   $('pLink').href = `https://www.youtube.com/watch?v=${encodeURIComponent(v.id)}`;
   $('pDesc').textContent = v.description || 'No description.';
   $('player').showModal();
+  want([v]);
   seen.add(v.id);
   store.set('td.seen', [...seen].slice(-2000));
 }
@@ -178,6 +260,31 @@ function waitForRefresh(since, tries = 0) {
 }
 
 // ---------- events ----------
+$('aiProvider').value = ai.provider || '';
+$('aiLang').value = ai.lang || 'English';
+showAI();
+$('aiProvider').addEventListener('change', showAI);
+$('aiSave').addEventListener('click', async () => {
+  const p = $('aiProvider').value;
+  ai.provider = p;
+  if ($('aiLang').value !== ai.lang) { cache = {}; store.set('td.sums', cache); }
+  ai.lang = $('aiLang').value;
+  if (p) { ai.keys[p] = $('aiKey').value.trim(); ai.models[p] = $('aiModel').value.trim() || PROVIDERS[p].model; }
+  store.set('td.ai', ai);
+  showAI();
+  if (!p) { $('aiMsg').textContent = 'AI summaries are off.'; return; }
+  if (!ai.keys[p]) { $('aiMsg').textContent = 'Paste a key first.'; return; }
+  $('aiSave').disabled = true;
+  $('aiMsg').textContent = 'Testing your key…';
+  try {
+    await callAI('Reply with the single word OK.');
+    $('aiMsg').textContent = 'Key works. Summaries will appear under videos.';
+    render();
+  } catch (e) {
+    $('aiMsg').textContent = `That didn't work: ${e.message}`;
+  } finally { $('aiSave').disabled = false; }
+});
+
 $('chips').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   filter = b.dataset.ch; store.set('td.channel', filter); render();
