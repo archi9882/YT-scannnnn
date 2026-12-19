@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-19T17:10:17.324Z",
+ "updated": "2026-12-19T17:23:33.912Z",
  "channels": [
   {
    "url": "https://www.youtube.com/@Asianometry",
    "id": "UC1LpsuAUaKoMzzJSEt5WImw",
    "name": "Asianometry",
+   "ok": true
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCbIeBdHsfTpHsICZy59ZzhA",
+   "id": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "name": "马克的技术工作坊",
+   "ok": true
+  },
+  {
+   "url": "https://www.youtube.com/@woomoozoo",
+   "id": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "name": "牧霧人 WOOMOOZOO",
    "ok": true
   }
  ],
@@ -16,7 +28,18 @@
    "channel": "Asianometry",
    "published": "2026-12-17T23:00:21+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 142388,
+   "views": 142703,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "8OD9THUdOvo",
+   "title": "带你本地部署 Qwen4-35B-A3B，从选版本、调参数到写代码，一次全部解释清楚！五年前的 MacBook Pro 也能跑起来",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-12-14T14:51:33+00:00",
+   "description": "本期视频，我会用 LM Studio，在一台 MacBook Pro（32GB 内存，M1 Pro 芯片）上，完整演示怎么部署本地大模型千问 4 35B-A3B。演示的过程中，我会把相关的概念都讲明白：模型的名字怎么看、量化是什么、显存怎么算、该选哪个版本、上下文和 GPU Offload 怎么设。这样你学会的就不只是这一个模型，以后换成其他任何模型，都能自己搞定。\n\n本期视频的具体内容包括：\n\n- 千问 4 做的三个例子：三维场景、小游戏和网页\n- 本地大模型的优势：保护隐私、使用不限量\n- 下载和安装 LM Studio\n- 模型名字的含义：参数量、A3B 和混合专家（MoE）\n- 下载选项：GGUF 和 MLX 的区别，量化的原理和取舍\n- 显存怎么算：苹果电脑和英伟达显卡的区别，显存、内存和模型大小的三种情况\n- LM Studio 的绿色、蓝色、红色标记，以及为什么 37GB 的模型在 32GB 的电脑上也能跑（千问 4 大表设计）\n- 上下文长度、GPU Offload 和最大并发请求数怎么设\n- 跟模型聊天，并用「鹈鹕骑自行车」测试一下它的水平\n- 让模型干活：在 OpenCode 和 Pi 里用上 LM Studio 的本地模型\n\n#本地大模型 #LMStudio #千问 #Qwen #Qwen4 #MoE #量化 #GGUF #MLX #显存 #OpenCode #Pi #AI #人工智能 #AI科普\n\n⏱ 时间轴：\n00:00 开头及千问 4 效果演示\n03:08 在线模型和本地模型怎么选\n05:16 下载和安装 LM Studio\n07:02 模型名称解释（35B、A3B、MoE）\n11:23 GGUF 和 MLX 是什么\n11:58 量化是怎么回事\n15:08 确认显存大小\n15:46 显存、内存和模型大小的关系\n19:12 千问 4 的大表设计\n23:11 设置上下文、GPU Offload 和并发数\n28:30 跟模型聊天：鹈鹕测试\n32:06 接入 OpenCode\n35:11 接入 Pi",
+   "views": 111606,
    "short": false,
    "summary": ""
   },
@@ -27,7 +50,7 @@
    "channel": "Asianometry",
    "published": "2026-12-13T23:00:10+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 117292,
+   "views": 117310,
    "short": false,
    "summary": ""
   },
@@ -38,7 +61,7 @@
    "channel": "Asianometry",
    "published": "2026-12-10T23:00:06+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 195891,
+   "views": 195900,
    "short": false,
    "summary": ""
   },
@@ -49,7 +72,7 @@
    "channel": "Asianometry",
    "published": "2026-12-06T23:00:08+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 874001,
+   "views": 874090,
    "short": false,
    "summary": ""
   },
@@ -60,7 +83,7 @@
    "channel": "Asianometry",
    "published": "2026-12-03T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 280245,
+   "views": 280296,
    "short": false,
    "summary": ""
   },
@@ -71,7 +94,7 @@
    "channel": "Asianometry",
    "published": "2026-11-29T23:00:24+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 976619,
+   "views": 976690,
    "short": false,
    "summary": ""
   },
@@ -82,7 +105,7 @@
    "channel": "Asianometry",
    "published": "2026-11-22T23:00:22+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 428488,
+   "views": 428496,
    "short": false,
    "summary": ""
   },
@@ -93,7 +116,7 @@
    "channel": "Asianometry",
    "published": "2026-11-19T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 208416,
+   "views": 208417,
    "short": false,
    "summary": ""
   },
@@ -115,7 +138,7 @@
    "channel": "Asianometry",
    "published": "2026-11-12T23:00:39+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 679188,
+   "views": 679210,
    "short": false,
    "summary": ""
   },
@@ -127,6 +150,17 @@
    "published": "2026-11-08T23:00:32+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
    "views": 203301,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "mkR8ueA4a50",
+   "title": "世界模型是怎么回事？从 Google 的 Genie 4 聊起：概念、演示、原理和用途",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-11-08T14:21:27+00:00",
+   "description": "本期视频，我会先带大家快速过一下最常见的三种世界模型，再从实际演示出发，一步步弄明白：Genie 4 这类世界模型是怎么一张一张把画面画出来的，又是怎么训练出来的，以及它能拿来做什么。\n\n本期视频的具体内容包括：\n\n- 最常见的三种世界模型：李飞飞的 3D 场景生成器、杨立昆想放进机器人脑子里的程序、Google 可以实时操控的视频生成模型\n- Genie 4 为什么能实时操控，它和普通的视频生成模型有什么不同\n- Genie 4 的官方演示，以及上手体验 Oasis 3\n- 世界模型的运行原理：根据之前的画面和用户的按键，一张一张地画出下一张\n- 训练：训练数据长什么样，为什么要给答案加上噪点\n- 生成：从一张全是噪点的图片开始，一轮一轮把画面画清楚，也就是常说的扩散（Diffusion）\n- 用途：训练自动驾驶、训练机器人、做游戏，以及它和真实世界的差距\n\n视频中的演示画面来自 Google DeepMind（Genie 4、Project Genie）和 Decart（Oasis 3）的官方网站。\n\n#世界模型 #WorldModel #Genie4 #Google #DeepMind #Oasis3 #AI #人工智能 #扩散模型 #自动驾驶 #机器人 #AI科普\n\n⏱ 时间轴：\n00:00 最常见的三种世界模型\n01:41 Genie 4 为什么能实时操控\n02:47 Genie 4 的官方演示\n04:35 上手体验 Oasis 3\n07:37 世界模型的运行流程\n10:14 世界模型的训练过程\n14:18 世界模型如何生成下一张图片\n17:34 整体流程回顾\n19:07 世界模型的用途",
+   "views": 46720,
    "short": false,
    "summary": ""
   },
@@ -172,6 +206,314 @@
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry",
    "views": 16909,
    "short": true,
+   "summary": ""
+  },
+  {
+   "id": "h0ALH6qBb7k",
+   "title": "如何审核 AI 写的代码？从写代码到上线，一套保证产品质量的全流程",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-10-25T14:43:40+00:00",
+   "description": "最近，Anthropic 发了一篇文章，介绍了 Claude Code 团队是怎么审核 AI 写的代码的。因为代码审核和整个发布流程是紧密关联的，所以文章其实把他们从写代码到上线的整个流程都讲了一遍。本期视频，我会结合自己的理解，带大家把这个流程从头到尾走一遍。看完之后，你不仅能了解该怎么审核 AI 写的代码，还能知道怎样搭建一套可靠的流程，保证 AI 写出来的产品的质量。\n\n本期视频的具体内容包括：\n\n- 传统的代码发布流程，以及 PR 前、PR 中、合并时、合并后四个阶段\n- PR 前：让 AI 自己验证产品能否正常运行，用全新的 agent 检查代码质量\n- PR 中：CI、AI 审核、安全审核和按风险审批，以及 Anthropic 是怎么优化 AI 审核的\n- 合并时与合并后：合并队列、功能开关、逐步上线和回滚\n- 在 AI 写代码的时代，人最需要做的到底是什么\n- 我对未来 AI 开发方向的一些判断\n\n#AI #ClaudeCode #Anthropic #代码审核 #codereview #AI编程 #agent #软件工程 #openai #harnessengineering\n\n🎥 相关视频：\nhttps://www.youtube.com/watch?v=7nCzfgDjSo8&t=1894s\n\n📄 相关文章：\nHow the Claude Code team does code review: https://claude.dev/blog/solving-code-review-at-anthropic/\n\n⏱ 时间轴：\n00:00 视频内容介绍\n01:25 传统代码发布流程\n02:58 PR 前：确保正常运行、检查代码质量\n05:09 PR 中：CI\n05:49 PR 中：AI 审核的三个步骤\n07:15 PR 中：如何优化 AI 审核\n14:31 PR 中：安全审核\n14:50 PR 中：按风险审批\n15:49 合并时：合并队列\n16:44 合并后：功能开关、逐步上线、观察和回滚\n18:15 流程小结\n20:30 人需要做的事情\n22:03 我的一些想法",
+   "views": 128766,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "dN-WfPb6Njs",
+   "title": "一个视频学会 Git + GitHub：AI 编程必不可少的两个工具",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-10-03T09:06:35+00:00",
+   "description": "这期视频从零开始，用一个小项目「马克待办」，带你把 Git 和 GitHub 的日常用法完整走一遍。每个概念都配了动画图解，每条命令都在终端里实际演示，跟着做就能学会。\n\n你会学到：\n- 安装 Git（用 AI 安装 / Windows / macOS）\n- 存档：工作区、暂存区、提交历史，git add 和 git commit 到底做了什么\n- 回滚：改动只在工作区、已进暂存区、已经提交，三种情况分别怎么退回去\n- 用 .gitignore 忽略不想提交的文件\n- 分支：创建、合并、处理合并冲突、两种合并策略\n- 进阶：Rebase、Stash、Worktree\n- GitHub：配置 SSH Key、创建仓库、上传代码、git clone 下载代码\n\n示例项目：https://github.com/MarkTechStation/MarkTodo\n\n时间戳：\n0:00:00 开场\n0:01:20 使用 AI 安装 Git\n0:02:00 手动安装 Git（Windows 版）\n0:03:13 手动安装 Git（macOS 版）\n0:04:48 如何存档\n0:19:42 回滚的 3 种场景\n0:21:50 回滚（改动只在工作区）\n0:27:29 回滚（改动已进暂存区）\n0:32:42 回滚（改动已提交为 commit）\n0:44:49 使用 .gitignore 忽略文件\n0:48:59 什么是分支\n0:52:53 创建分支\n0:59:32 合并分支\n1:00:54 处理合并冲突\n1:09:55 两次合并的区别\n1:12:19 Rebase\n1:19:23 Stash\n1:28:02 Worktree\n1:37:22 GitHub 的使用场景\n1:38:27 配置 SSH Key\n1:42:47 创建 GitHub 仓库\n1:44:16 上传代码到 GitHub\n1:48:09 从 GitHub 下载代码\n\n#Git #GitHub #教程 #AI #编程 #代码",
+   "views": 36469,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "KJybu1Y2tyY",
+   "title": "我的 AI 编程全流程：如何使用 AI 稳定交付一个高质量的产品",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-08-29T11:36:30+00:00",
+   "description": "#ai #编程 #教学 #codex #openai #claudecode #opencode #vibecoding #agent \n\n时间轴：\n00:00 视频内容介绍\n01:08 挑选编程 Agent\n02:24 环境搭建\n06:26 产品方案设计\n14:43 技术方案设计\n17:17 产品实现\n20:15 整体流程回顾\n\n相关视频：\nhttps://www.youtube.com/watch?v=HQGUed-e2wM\nhttps://www.youtube.com/watch?v=v3fDWFRzS7E",
+   "views": 594197,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "5M0bwvHcFko",
+   "title": "Keynote 动画制作全流程，以及我对 AI 动画的一些看法",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-08-09T11:53:34+00:00",
+   "description": "这个视频一共分为两个部分：\n\n1. Keynote 动画制作教学：这部分会完整介绍如何使用 Keynote 制作科普动画，包括 Keynote 的基本操作、神奇移动的使用方法和限制、动画音效的配置与常见问题、旁白录制、视频导出，以及最后如何在剪辑软件中将动画和旁白合成为完整视频。\n2. 我对 AI 动画的一些看法：这部分主要讨论 AI 动画是否一定更好、更快，以及 AI 动画和 Keynote 动画各自的优势与局限。最后，我也会聊聊在我看来，做动画时真正重要的是什么。\n \n#keynote #AI #动画 #教学\n\n时间轴：\n00:00 视频内容介绍\n01:30 Keynote 动画制作（画面部分）\n22:20 Keynote 动画制作（音效部分）\n26:39 录制旁白\n28:15 录制 Keynote 动画\n33:18 将旁白和动画合并为最终视频\n35:21 引出 AI 动画的两点问题\n36:52 AI 做动画一定更好吗？\n45:22 AI 做动画一定更快吗？\n50:44 做动画，最重要的是什么?\n\n相关视频：\nhttps://www.youtube.com/watch?v=yDc0_8emz7M\nhttps://www.youtube.com/watch?v=QNiaoD5RxPA&t=322s",
+   "views": 14457,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "v3fDWFRzS7E",
+   "title": "如何使用第三方模型驱动 Codex（无需 OpenAI 账号）",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-06-28T13:19:16+00:00",
+   "description": "#openai  #codex #claudecode #ai #model #llm #deepseek #anthropic \n\n时间轴：\n00:00 视频内容介绍\n00:31 安装 Codex\n01:30 申请 Deepseek API Key\n02:23 配置 CC Switch\n05:43 关于模型显示与选择的问题\n07:07 使用重新登录的办法显示模型列表\n08:03 更改默认模型\n\n相关视频：\nhttps://www.youtube.com/watch?v=HQGUed-e2wM&t=402s",
+   "views": 38073,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "iKbMyLrd3eU",
+   "title": "粽子…",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2026-06-20T04:00:27+00:00",
+   "description": "",
+   "views": 1687,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "HQGUed-e2wM",
+   "title": "Codex 从 0 到 1 全攻略 - Annotate / Fork / Archive / Plan / Plugin / Skill / Automation / Mobile ......",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-06-08T00:40:15+00:00",
+   "description": "#codex #openai #claudecode #anthropic #gpt\n\n时间轴：\n00:00 视频内容介绍\n01:01 下载并安装 Codex\n01:25 Codex 登录与套餐选择\n03:27 实现第一版马克笔记\n06:05 预览区域的使用\n06:39 Annotate\n08:18 预览区域的安全限制\n10:06 三种安全模式\n12:17 模型配置\n13:50 使用内置终端\n14:54 编辑消息\n16:48 使用 Codex 的 Git 功能\n18:22 Fork\n24:43 会话归档\n25:37 AGENTS.md\n29:32 Plan Mode\n35:27 同时运行多个任务\n40:14 Plugin 简介\n42:37 使用 Presentations Plugin 做 PPT\n44:30 使用 Chrome Plugin 操作浏览器\n46:52 使用 Computer Use Plugin 操作电脑\n49:37 使用 Image Gen Skill 生成图片\n52:42 自己写一个 Skill\n53:47 定时任务\n56:03 Codex Mobile",
+   "views": 158854,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "7nCzfgDjSo8",
+   "title": "Harness Engineering 到底是什么？概念、实战与争议，一次全部讲清楚",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-05-05T11:11:42+00:00",
+   "description": "继 Prompt Engineering、Context Engineering 之后，AI 圈最近又冒出了一个新名词，叫做 Harness Engineering。本期视频，我会带大家了解关于 Harness Engineering 的一切，具体包括：\n\n- Harness Engineering 是什么？\n- Harness Engineering 与 Prompt Engineering、Context Engineering 有什么关系\n- OpenAI 和 Anthropic 在 Harness Engineering 方面的实战\n- Harness Engineering 的来源\n- Harness Engineering 是不是噱头？它是软件工程领域的一次技术突破，还是 AI 圈的又一次概念炒作？\n\n🎥 相关视频：\nhttps://www.youtube.com/watch?v=7qO8-kx3gW8&t=1705s\nhttps://www.youtube.com/watch?v=yDc0_8emz7M\nhttps://www.youtube.com/watch?v=25DEMZ7wsSM&t=630s\nhttps://www.youtube.com/watch?v=GE0pFiFJTKo&t=2s\nhttps://www.youtube.com/watch?v=WWdlme1EAGI&t=8s\n\n⏱ 时间轴：\n00:00 视频内容介绍\n00:51 Prompt Engineering 和 Context Engineering\n04:50 Harness Engineering 是什么\n09:06 OpenAI 的 Harness Engineering 实战\n18:41 Anthropic 的 Harness Engineering 实战\n27:19 Harness Engineering 是不是噱头\n\n🗎 相关文章链接\n\nOpenAI:\n- Harness engineering: leveraging Codex in an agent-first world\n    https://openai.com/index/harness-engineering/\n\nAnthropic:\n- Effective harnesses for long-running agents\n    https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents\n- Harness design for long-running application development\n    https://www.anthropic.com/engineering/harness-design-long-running-apps\n\nLangChain:\n- The Anatomy of an Agent Harness\n    https://www.langchain.com/blog/the-anatomy-of-an-agent-harness\n\nMitchell Hashimoto:\n- My AI Adoption Journey\n    https://mitchellh.com/writing/my-ai-adoption-journey\n\nmartinfowler.com:\n- Harness Engineering - first",
+   "views": 157013,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "NApOvFHCb8s",
+   "title": "为什么越来越多的人抛弃 MCP，转向 CLI？",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-04-10T00:52:23+00:00",
+   "description": "为什么越来越多的人抛弃 MCP，转向 CLI？#modelcontextprotocol #cli #agent #ai #llm #token #openclaw \n\n📹 相关视频：\n- https://www.youtube.com/watch?v=7qO8-kx3gW8&t=1705s\n- https://www.youtube.com/watch?v=GE0pFiFJTKo\n- https://www.youtube.com/watch?v=yDc0_8emz7M\n- https://www.youtube.com/watch?v=yjBUnbRgiNs&t=1361s\n\n⌚️ 时间轴：\n00:00 视频内容介绍\n01:23 CLI 工具的优势（Token 消耗小）\n06:40 CLI 工具的优势（执行效率高）\n11:08 MCP 工具的优势（更可控）\n12:43 MCP 工具的优势（更安全）\n14:29 未来属于谁？",
+   "views": 148242,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "7qO8-kx3gW8",
+   "title": "从 LLM 到 Agent Skill，一期视频带你打通底层逻辑！",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-03-14T14:16:29+00:00",
+   "description": "📌 AI 核心概念大串联：LLM, Token, Context, Context Window, Prompt, User Prompt, System Prompt, Tool, MCP, Agent, Agent Skill，一期视频带你打通 AI 底层逻辑！\n\n#llm #token #contextengineering #context #contextwindow #prompt #tools #modelcontextprotocol #agent #agentskills #ai \n\n🎥 相关视频：\nhttps://www.youtube.com/watch?v=yjBUnbRgiNs&t=1361s\nhttps://www.youtube.com/watch?v=zrs_HWkZS5w\nhttps://www.youtube.com/watch?v=YyVkXrXxvX8\nhttps://www.youtube.com/watch?v=WWdlme1EAGI&t=8s\nhttps://www.youtube.com/watch?v=GE0pFiFJTKo\nhttps://www.youtube.com/watch?v=QNiaoD5RxPA&t=259s\nhttps://www.youtube.com/watch?v=yDc0_8emz7M\n\n⏱ 时间轴：\n00:00 视频内容介绍\n00:31 LLM\n03:02 Token\n08:10 Context\n11:41 Prompt\n15:11 Tool\n19:20 MCP\n21:08 Agent\n24:09 Agent Skill\n30:44 总结",
+   "views": 1062928,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "AT4b9kLtQCQ",
+   "title": "Claude Code 从 0 到 1 全攻略 —— MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务 / 权限 ......",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2026-01-25T09:42:46+00:00",
+   "description": "Claude Code 从 0 到 1 全攻略 #claude #claudecode #ai #agent #llm #code #编程 #vibecoding\n\n📌 本视频带大家从零开始，把 Claude Code 从“尝鲜”工具变成真正的“生产力利器”。\n\n🎥 其他相关视频：\nhttps://www.youtube.com/watch?v=yDc0_8emz7M\nhttps://www.youtube.com/watch?v=GE0pFiFJTKo\nhttps://www.youtube.com/watch?v=yjBUnbRgiNs\n\n🔗 相关链接：\nClaude Code 官方链接：https://claude.com/product/claude-code\nFigma MCP Server 官方安装说明：https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/#claude-code\n\n⏱ 时间轴：\n00:00 视频内容介绍\n01:09 安装并登录\n02:50 基础功能演示\n06:18 规划模式\n10:04 权限检测与后台任务管理\n15:35 图片, MCP 与上下文管理\n29:46 Hook\n33:16 Agent Skill\n36:00 SubAgent\n40:38 Plugin\n\n更详细的时间轴请见置顶评论",
+   "views": 413770,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "yDc0_8emz7M",
+   "title": "Agent Skill 从使用到原理，一次讲清",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2025-12-31T21:56:42+00:00",
+   "description": "Agent Skill —— 从使用到原理，一次讲清 #agent #skills #anthropic #llm #modelcontextprotocol \n\n📌 本视频带你彻底搞懂 Agent Skill 的方方面面，具体包括：\n1. Agent Skill 本质是什么\n2. Agent Skill 的使用方法\n3. Agent Skill 背后所使用的渐进式披露机制是什么\n4. Agent Skill 与 MCP 的区别，到底应该选择哪一个\n\n🎥 其他相关视频：\n- https://www.youtube.com/watch?v=GE0pFiFJTKo\n- https://www.youtube.com/watch?v=25DEMZ7wsSM&t=16s\n- https://www.youtube.com/watch?v=geEDnyFY_dw\n\n🔗 相关链接：\n- Agent Skill 官方规范：https://agentskills.io/home\n- Skills explained（含 Anthropic 对 Skill vs MCP 解释）：https://claude.com/blog/skills-explained\n- Claude Code 接入说明：https://code.claude.com/docs/en/skills\n- Codex 接入说明：https://developers.openai.com/codex/skills/\n- Cursor 接入说明：https://cursor.com/cn/docs/context/skills\n- VS Code 接入说明：https://code.visualstudio.com/docs/copilot/customization/agent-skills\n\n⏱ 时间轴：\n 00:00 视频内容简介\n 01:25 Agent Skill 是什么\n 02:22 Agent Skill 的基本用法\n 07:21 Agent Skill 的高级用法（Reference）\n 11:21 Agent Skill 的高级用法（Script）\n 13:49 渐进式披露机制\n 15:42 Agent Skill vs MCP",
+   "views": 443751,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "QNiaoD5RxPA",
+   "title": "Token 到底是什么？—— 揭秘大模型背后的“文字压缩术”",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2025-12-14T06:15:26+00:00",
+   "description": "Token 到底是什么？—— 揭秘大模型背后的“文字压缩术” #token #tokenizer #llm #ai #chatgpt #bpe #contextwindow #transformers \n\n📌 本视频带你彻底搞懂大模型中最基础但也最易被忽略的概念：Token 与 Tokenizer，你将学到：\n- 为什么 40 万 Context Window 不等于 40 万个字？\n- Tokenizer 如何把人类文字变成机器能懂的数字\n- BPE 算法全演示：看机器如何通过“找规律”合并字符（训练过程）\n- 1 个 Token 到底等于多少字？掌握最实用的换算公式\n\n🎥 其他相关视频：\nhttps://www.youtube.com/watch?v=geEDnyFY_dw\nhttps://www.youtube.com/watch?v=GE0pFiFJTKo&t=11s\nhttps://www.youtube.com/watch?v=25DEMZ7wsSM\n\n⏱ 时间轴：\n00:00 视频内容简介\n00:37 大模型的基本工作原理\n03:06 Tokenizer的训练过程\n07:42 Tokenizer的使用过程\n09:27 Token与字数的换算关系",
+   "views": 179173,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "geEDnyFY_dw",
+   "title": "Temperature & Top-p：掌控大模型的创造力开关",
+   "channelId": "UCbIeBdHsfTpHsICZy59ZzhA",
+   "channel": "马克的技术工作坊",
+   "published": "2025-11-29T23:11:19+00:00",
+   "description": "Temperature & Top-p —— 掌控大模型的创造力开关 #temperature #topp #llm #ai #chatgpt #gemini #claude #anthropic #sampling #softmax\n\n📌 本视频带你彻底搞懂大模型中的两个关键参数：Temperature 与 Top-p，你将学到：\n- 大模型输出的完整三步：生成分数 → Softmax 概率 → 加权采样\n- Temperature 如何改变概率分布，让模型“稳定”或“狂野” \n- Top-p 如何剪掉长尾垃圾词，阻止模型跑题 \n- 两者的区别、联系，以及怎么调最合理 \n\n🎥 其他相关视频：\n- https://www.youtube.com/watch?v=GE0pFiFJTKo&t=11s\n- https://www.youtube.com/watch?v=25DEMZ7wsSM\n- https://www.youtube.com/watch?v=WWdlme1EAGI\n\n⏱ 时间轴：\n00:00 视频内容介绍\n02:00 生成分数\n04:47 转换概率\n06:43 加权采样\n08:38 Temperature\n13:34 Top-p",
+   "views": 12358,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "cPLQwlRRsSU",
+   "title": "粽子？",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2025-05-31T12:50:48+00:00",
+   "description": "",
+   "views": 2556,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "dhTg1USGtz4",
+   "title": "讓加里歐飛 Let Galio Fly",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2024-11-10T11:22:52+00:00",
+   "description": "S7的加里歐飛了7年，S14完美落地。\n恭喜FAKER第五冠🏆🏆🏆🏆🏆",
+   "views": 401684,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "WpUhqqdGgmo",
+   "title": "金…金桔🍊",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2024-07-02T04:54:28+00:00",
+   "description": "",
+   "views": 419,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "6IDPQw8Rggc",
+   "title": "Faker slickback",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-11-17T11:19:03+00:00",
+   "description": "",
+   "views": 261041,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "LjQ-GLvHLTg",
+   "title": "種子種子總之粽子",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-06-22T15:46:54+00:00",
+   "description": "妙蛙粽子重出江湖\n總之就是粽子\n#粽子 #端午節 #妙蛙種子 #種資 #噴火龍 #傑尼龜 #種子種子",
+   "views": 5210,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "5yvsaoFfhKI",
+   "title": "草皮~草皮~#牧霧人 #原創動畫",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-02-22T12:00:06+00:00",
+   "description": "草皮保養中...",
+   "views": 5509,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "y1kgnizioRo",
+   "title": "AI少女動畫化",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-02-19T08:30:21+00:00",
+   "description": "把AI少女變成動畫，你喜歡就送給你\n完整版 https://youtu.be/jTdrVe5IT1A",
+   "views": 2590,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "jTdrVe5IT1A",
+   "title": "把AI少女變成動畫，你喜歡就送給你",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-02-19T08:30:10+00:00",
+   "description": "AI少女和貓頭鷹🐈🦅",
+   "views": 2186,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "KeUu1zq99uU",
+   "title": "一本書的故事  #shorts",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-02-15T12:04:18+00:00",
+   "description": "就是一本書 #shorts #冷笑話 #原創動畫",
+   "views": 3628,
+   "short": true,
+   "summary": ""
+  },
+  {
+   "id": "cgJPl7KGFrY",
+   "title": "呆呆獸生病?😷",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-01-31T12:07:47+00:00",
+   "description": "呆呆獸生病?\n這隻呆呆獸病了，不如把牠....",
+   "views": 2880,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "Gchu4EkBZDY",
+   "title": "新年快樂!",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2023-01-21T12:00:10+00:00",
+   "description": "新年快樂!",
+   "views": 847,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "e9KBNqzLRAs",
+   "title": "首投族的考驗",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2022-11-25T03:00:17+00:00",
+   "description": "首投族!首投族!首投族!\n#首投族 #投票",
+   "views": 956,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "qMlAQ3x1Xvc",
+   "title": "DEFT 🦙  | DRX vs. T1 | WORLDS 22 | FINALS |",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2022-11-05T09:49:26+00:00",
+   "description": "今年世界賽太好看了，DEFT太有話題性了。\n\n― ― ― ― ― ― ― ― ― ―\n\n🦙恭喜DRX奪冠!🦙 🏆✨\n\n\n#駝 vs GOAT\n#麻浦高中對決\n#老四逆襲\n#主堡差一下，讓二追三\n#DEFT手刃無數前隊友(?",
+   "views": 17949,
+   "short": false,
+   "summary": ""
+  },
+  {
+   "id": "lhpCl96GoGc",
+   "title": "〈泡泡〉MV外傳  feat. @mekameeee",
+   "channelId": "UChShdDi_Q9Jk7NuuHpqEfDw",
+   "channel": "牧霧人 WOOMOOZOO",
+   "published": "2022-10-30T09:44:21+00:00",
+   "description": "〈泡泡〉MV外傳  feat.  @mekameeee  \n這支影片的角色是來自梅康米和我一起畫的MV\n\n🐳劉家凱 Kay Liu -〈泡泡〉( feat. 旺福 WONFU ) Official Music Video🦑\nMV連結：https://youtu.be/BEbKLer5lBk",
+   "views": 430,
+   "short": false,
    "summary": ""
   }
  ]
