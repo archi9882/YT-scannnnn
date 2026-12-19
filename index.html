@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tube Desk</title>
+<meta name="description" content="A personal video feed with only the YouTube channels I chose, with short AI summaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./">Tube Desk</a>
+    <input id="q" type="search" placeholder="Search titles and summaries" aria-label="Search videos">
+    <label class="toggle"><input id="shorts" type="checkbox" checked> Shorts</label>
+  </div>
+  <nav class="wrap chips scroll" id="chips" aria-label="Channels"></nav>
+</header>
+
+<main class="wrap">
+  <section id="hero" class="hero"></section>
+  <p class="meta" id="status">Loading videos…</p>
+  <section id="grid" class="grid"></section>
+</main>
+
+<button id="panelBtn" class="fab" aria-expanded="false" aria-controls="panel">Channels</button>
+<aside id="panel" class="panel" hidden>
+  <div class="panel-head">
+    <h2>Your channels</h2>
+    <button id="panelClose" class="icon" aria-label="Close">×</button>
+  </div>
+  <ul id="chList" class="chlist"></ul>
+  <form id="addForm" class="add">
+    <input id="addUrl" type="text" placeholder="Paste a channel link or @handle" aria-label="Channel link">
+    <button type="submit">Add</button>
+  </form>
+  <p class="hint" id="pendingNote"></p>
+  <button id="saveBtn" class="primary" hidden>Save changes</button>
+  <details id="tokenBox">
+    <summary>GitHub key for saving</summary>
+    <p class="hint">Saving writes your channel list to your GitHub repo. Create a fine-grained token with access to this repo only and the <b>Contents: Read and write</b> permission, then paste it here. It stays in this browser.</p>
+    <p class="hint"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token on GitHub</a></p>
+    <input id="token" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token">
+  </details>
+  <p class="hint" id="saveMsg" role="status"></p>
+</aside>
+
+<dialog id="player" class="player">
+  <div class="frame" id="frame"></div>
+  <div class="pbody">
+    <h2 id="pTitle"></h2>
+    <p class="meta" id="pMeta"></p>
+    <div id="pSummary" class="summary"></div>
+    <p><a id="pLink" target="_blank" rel="noopener">Open on YouTube</a></p>
+    <details><summary>Description</summary><p id="pDesc" class="desc"></p></details>
+  </div>
+  <button id="pClose" class="icon close" aria-label="Close player">×</button>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
