@@ -28,7 +28,7 @@ const PROVIDERS = {
   gemini: { model: 'gemini-3.5-flash-lite', keyUrl: 'https://aistudio.google.com/apikey', keyName: 'Google AI Studio' },
   openai: { model: 'gpt-6-luna', keyUrl: 'https://platform.openai.com/api-keys', keyName: 'OpenAI Platform' },
 };
-let ai = store.get('td.ai', { provider: '', keys: {}, models: {}, lang: 'English' });
+let ai = store.get('td.ai', { provider: '', keys: {}, models: {}, lang: 'English', auto: false });
 let cache = store.get('td.sums', {});
 const busy = new Set();
 let queue = [], running = false;
@@ -68,8 +68,8 @@ async function callAI(text) {
 }
 
 const aiReady = () => ai.provider && ai.keys[ai.provider];
-function want(videos) {
-  if (!aiReady()) return;
+function want(videos, force) {
+  if (!aiReady() || (!force && !ai.auto)) return;
   for (const v of videos) if (!sumOf(v) && !busy.has(v.id) && !queue.includes(v)) queue.push(v);
   pump();
 }
@@ -110,7 +110,9 @@ const ago = iso => {
 const views = n => !n ? '' : n >= 1e6 ? `${(n / 1e6).toFixed(1)}M views` : n >= 1e3 ? `${Math.round(n / 1e3)}K views` : `${n} views`;
 const thumb = id => `https://i.ytimg.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
 const sumOf = v => (ai.lang !== 'English' && aiReady()) ? (cache[v.id] || '') : (v.summary || cache[v.id] || '');
-const summaryHtml = v => sumOf(v) ? `<b>AI summary</b> · ${esc(sumOf(v))}` : (busy.has(v.id) ? '<i>Summarizing…</i>' : '');
+const summaryHtml = v => sumOf(v) ? `<b>AI summary</b> · ${esc(sumOf(v))}`
+  : busy.has(v.id) ? '<i>Summarizing…</i>'
+  : `<button type="button" class="sumbtn" data-sum="${esc(v.id)}">Summarize</button>`;
 
 async function load() {
   try {
@@ -260,8 +262,21 @@ function waitForRefresh(since, tries = 0) {
 }
 
 // ---------- events ----------
+document.addEventListener('click', e => {
+  const b = e.target.closest('.sumbtn'); if (!b) return;
+  e.stopPropagation();
+  if (!aiReady()) {
+    setPanel(true); $('aiBox').open = true;
+    $('aiMsg').textContent = 'Pick a service and paste your key, then press Summarize again.';
+    $('aiProvider').focus();
+    return;
+  }
+  const v = data.videos.find(x => x.id === b.dataset.sum);
+  if (v) { $('aiMsg').textContent = ''; want([v], true); busy.add(v.id); paint(v.id); }
+}, true);
 $('aiProvider').value = ai.provider || '';
 $('aiLang').value = ai.lang || 'English';
+$('aiAuto').checked = !!ai.auto;
 showAI();
 $('aiProvider').addEventListener('change', showAI);
 $('aiSave').addEventListener('click', async () => {
@@ -269,6 +284,7 @@ $('aiSave').addEventListener('click', async () => {
   ai.provider = p;
   if ($('aiLang').value !== ai.lang) { cache = {}; store.set('td.sums', cache); }
   ai.lang = $('aiLang').value;
+  ai.auto = $('aiAuto').checked;
   if (p) { ai.keys[p] = $('aiKey').value.trim(); ai.models[p] = $('aiModel').value.trim() || PROVIDERS[p].model; }
   store.set('td.ai', ai);
   showAI();
@@ -293,7 +309,7 @@ $('q').addEventListener('input', render);
 $('shorts').checked = store.get('td.shorts', true);
 $('shorts').addEventListener('change', () => { store.set('td.shorts', $('shorts').checked); render(); });
 $('grid').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
-$('grid').addEventListener('keydown', e => { const c = e.target.closest('.card'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(c.dataset.id); } });
+$('grid').addEventListener('keydown', e => { if (e.target.closest('.sumbtn')) return; const c = e.target.closest('.card'); if (c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(c.dataset.id); } });
 $('hero').addEventListener('click', () => open($('hero').dataset.id));
 $('pClose').addEventListener('click', closePlayer);
 $('player').addEventListener('close', () => { if (current) closePlayer(); });
