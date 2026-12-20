@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:26:25.029Z",
+ "updated": "2026-12-20T05:13:28.642Z",
  "channels": [
   {
    "url": "https://www.youtube.com/@Asianometry",
@@ -11,7 +11,8 @@
    "url": "https://www.youtube.com/channel/UCbIeBdHsfTpHsICZy59ZzhA",
    "id": "UCbIeBdHsfTpHsICZy59ZzhA",
    "name": "马克的技术工作坊",
-   "ok": true
+   "ok": false,
+   "error": "feed UCbIeBdHsfTpHsICZy59ZzhA: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@woomoozoo",
@@ -23,7 +24,8 @@
    "url": "https://www.youtube.com/@aisuperdomain",
    "id": "UCIomFkAj4Vq_rGX2Jot7D8A",
    "name": "AI超元域",
-   "ok": true
+   "ok": false,
+   "error": "feed UCIomFkAj4Vq_rGX2Jot7D8A: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/channel/UClS6pCZv-8v8j5TsrBVSZJw",
@@ -46,7 +48,7 @@
    "channel": "老马",
    "published": "2026-12-19T18:17:01+00:00",
    "description": "关联推荐：\n马斯克下场撕Claude“投毒”？ https://youtu.be/_3R3kca1Or4\nClaude翻车，给用户代码投毒？ https://youtu.be/3FDmzyAgNgU\nOpenAI与Anthropic联合声明：AI发现密码学弱点 https://youtu.be/dwEw7svwRvQ\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\nNSA紧急公告：AI到底发现了什么？ https://youtu.be/jQfFSYir4f0\nClaude 60小时攻破后量子算法 https://youtu.be/SXeU3acIvAw\n\n图文版：https://haoyangma.com/posts/anthropic-pretrain-research-limit/\n\n12月18日，Anthropic 宣布从下一代 Opus 开始，Claude 将拦截与大语言模型预训练有关的研究；第二天，马斯克在 X 上批评这套安全护栏误伤了正常科研，并提到 Epic Games 创始人 Tim Sweeney 用 Claude 做数学研究被封号。这期视频把这件事讲清楚：Anthropic 到底限制了什么、为什么偏偏限制预训练、算力乘数和递归自我改进是怎么回事，以及马斯克的批评有哪些已有记录、哪些还缺独立核实。\n\n章节：\n0:00 Anthropic 限制 Claude 做 AI 研究\n0:34 马斯克与斯威尼的批评\n0:48 两项此前未充分说明的措施\n1:20 为什么限制预训练：算力乘数\n2:18 递归自我改进\n2:46 两层限制机制\n4:17 斯威尼事件与蒸馏检测\n5:33 联合声明与公开信\n6:02 预训练研究与密码学的技术交叉\n6:46 下一代预训练推迟约 6 周\n7:44 接下来值得关注什么\n\n声明：\n· 本期是对公开信息的解读，不判断各方对错；斯威尼被封号的具体原因，目前缺少能够独立核实的记录。\n· 片中动画与图示仅作示意。\n· 画面中的网页、推文为录屏，讲解视频与访谈片段为转载资料，已在画面标注来源；其中算力乘数、模型蒸馏的讲解画面分别来自 https://www.youtube.com/watch?v=eUdofqh70Ik 、https://www.youtube.com/watch?v=_y4HbD0iBok ，GPU 机房画面来自 https://www.youtube.com/watch?v=N5AJJ0tAoxc 。\n\n图片署名：\n· Tim Sweeney 照片：“Tim Sweeney, GDCA 2017”，Official GDC，CC BY 2.0，来自维基共享资源。\n· Dario Amodei 封面参考照：“Dario Amodei in 2023”，UK Prime Minister's Office，CC BY 2.0，来自维基共享资源；封面人像为据此生成的插图。\n· 马斯克照片：美国空军学院，公有领域。\n\n#Anthropic #Claude #马斯克 #AI研究 #老马AI快报",
-   "views": 7,
+   "views": 36,
    "short": false,
    "summary": ""
   },
@@ -57,7 +59,7 @@
    "channel": "老马",
    "published": "2026-12-18T15:08:38+00:00",
    "description": "关联推荐：\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nAI 时代该如何学习：出题能力 https://youtu.be/Kja-qhuseVI\nAI 时代学什么：学得越慢，反而越快 https://youtu.be/O3kvSbcoNvI\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\n\n图文版：https://haoyangma.com/posts/reinvent-shannon-information-theory/\n\n前置知识系列，内容偏基础入门，请按需观看。\n一句话版：有 AI 之后，学习可以变得比以前更简单，只需要从熟悉的知识出发，找到自己最容易接受的表达，剩余的复杂翻译工作，可以外包给 AI 去做。本期用香农熵公式的推导来演示。\n\n信息熵为什么是 −Σ pᵢ log₂ pᵢ？信息量（自信息）为什么要用对数？这期做一个思维实验：忘掉现有的信息论，只带着已经掌握的数学知识，从一个小学减法 I = 1 − p 出发，从头推出信息量、比特和信息熵（香农熵）的公式 H = −Σ pᵢ log₂ pᵢ。\n\n这期的推导路线（适合信息论入门）：\n- 什么是信息量（自信息）：概率越高，信息量越小；概率越低，信息量越大\n- 先用减法 I = 1 − p 试第一个公式，再用倒数 I = 1/p − 1 把低概率事件拉开\n- 抛硬币测试：信息量应该像长度、重量一样，能用普通加法累积\n- 为什么信息量要用对数：从二叉树到 I = −log₂ p，以及“比特”这个单位\n- 什么是信息熵：平均信息量，以及怎么得到 H = −Σ pᵢ log₂ pᵢ\n- 减法版本能不能继续用：a ⊕ b = a + b − ab，以及和香农版本之间的转换器\n- 私有协议与公有协议：用 AI 建立自己的学习路径\n\n声明：\n- 本期讲的是香农熵公式（信息熵），不是信道容量公式 C = B·log₂(1 + S/N)。\n- 本期是一次思维实验，演示的是一条可以自洽走通的推导路线，并不是香农 1948 年论文的原始推导。\n- 动画为示意，严格的表述和证明请以原论文及信息论教材为准。\n- 本期只讲信息量与信息熵，信息论的其余内容（编码定理、信道容量等）没有展开。\n\n⏱ 章节\n00:00 开场：香农熵公式与小学减法\n00:37 什么是信息量（自信息）\n01:48 用减法和倒数发明第一个公式\n02:53 抛硬币测试：让信息量能用加法累积\n04:14 为什么信息量要用对数：二叉树与比特\n05:39 什么是信息熵：平均信息量与香农熵\n06:53 另一种加法与私有协议\n08:34 用 AI 学习：建立自己的私有协议\n\n🔗 参考与延伸阅读\n- 香农原论文《A Mathematical Theory of Communication》（Bell System Technical Journal, 1948）：https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf\n- 同一篇论文的 Bell 系统技术期刊馆藏（Internet Archive）：https://archive.org/details/bstj27-3-379\n- Da",
-   "views": 380,
+   "views": 421,
    "short": false,
    "summary": ""
   },
@@ -79,7 +81,7 @@
    "channel": "Asianometry",
    "published": "2026-12-17T23:00:21+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 146610,
+   "views": 153244,
    "short": false,
    "summary": ""
   },
@@ -90,7 +92,7 @@
    "channel": "老马",
    "published": "2026-12-16T14:59:05+00:00",
    "description": "图文版：https://haoyangma.com/posts/github-daily-ep1/\n\n《GitHub 每日推荐》第 1 期，聊三个最近很值得关注的开源项目：不用 Mac 就能在 Linux 上跑苹果原生 iOS 模拟器的 x86Sim、靠“显存 + 内存 + 硬盘”三层架构在普通电脑上跑本地 MoE 大模型的推理引擎 Magnitude，以及浏览器里用 WebGL 2 光线步进实现的实时体积云 Cloud Lab。\n\n本期项目速览：\n- x86Sim（GPL-3.0）：把苹果原生模拟器搬到 Linux 上运行，运行时将 arm64 翻译成 x86，图形走 GPU；支持 iPhone、iPad、Apple TV、Watch、Vision Pro，能装 ipa、跑 XCTest / LLDB，并带 Linux CI 用的 GitHub Action（Windows 经 WSL2 为 CPU 渲染，系统建议 Ubuntu 24.04+ / 16GB 内存 / 45GB 硬盘）。\n- Magnitude（Apache-2.0）：面向 MoE 混合专家模型的本地开源推理引擎，把常用专家放显存、次常用放内存、其余放固态硬盘按需只读加载；支持 Apple Silicon / NVIDIA / AMD / Intel 及纯 CPU，下载模型时按芯片自动调优，可一键接入 Claude Code、Codex、OpenCode 或走 OpenAI 兼容接口。\n- Cloud Lab（未声明 License）：基于 WebGL 2 三维密度场光线步进的实时体积云，支持飞进云中，提供 8 种云形 × 7 套独立光照，复制 engine 文件夹到静态网站即可使用，无构建步骤与外部依赖。\n\n声明：\n- 本期项目信息整理自截至 2026 年 12 月 14 日的公开仓库 README、Release 与官方文档；文中“数据不离开本地”“SSD 读权重只读无写入磨损”等表述均为项目方说明，实际性能与稳定性取决于具体硬件与版本更新。\n- Cloud Lab 仓库当前未声明开源协议（License 字段为空），如需用于商业或生产项目，请先自行联系作者确认授权。\n- 视频中部分架构示意与云层切换画面为讲解用自制示意，部分演示片段取自第三方评测视频（见下方素材出处）。\n\n⏱ 章节\n00:00 开场：本期 3 个 GitHub 开源项目\n00:15 x86Sim：不用 Mac，在 Linux 上跑苹果原生 iOS 模拟器\n01:10 Magnitude：显存 + 内存 + SSD 三层跑本地 MoE 大模型\n02:18 Cloud Lab：WebGL 2 浏览器实时体积云\n02:59 总结与项目链接\n\n🔗 项目链接\n- x86Sim（GPL-3.0）：https://github.com/x86sim/x86sim\n- Magnitude（Apache-2.0）：https://github.com/magnitudedev/magnitude\n- Magnitude 官网与各机型测速：https://magnitude.dev/\n- Cloud Lab（未声明 License，使用前请确认授权）：https://github.com/lovisdotio/cloud-lab\n\n🎬 素材出处\n- x86Sim 官方仓库演示视频与截图：https://github.com/x86sim/x86sim\n- AwesomeFOSS — Magnitude: Why 1 Fre",
-   "views": 49,
+   "views": 51,
    "short": false,
    "summary": ""
   },
@@ -112,7 +114,7 @@
    "channel": "老马",
    "published": "2026-12-15T12:33:53+00:00",
    "description": "关联推荐：\nGPT-6.3 Astra 评测 https://youtu.be/iuBy2QnqWUo\n\n图文版：https://haoyangma.com/posts/openai-skydive-explained/\n\nOpenAI 在 12 月 14 日发布了 ChatGPT 桌面端的新功能 Skydive：说一句话或打一行字，AI 就能看着你的屏幕，自己点击、输入、切换应用，甚至你话还没说完，它已经开始做第一步。本期用 3 分半讲清楚：它是什么、为什么比以前的“电脑操作”快、怎么随时叫停、隐私怎么处理、谁现在能用、用量怎么算。\n\n本期要点：\n- 是什么：ChatGPT 桌面端的新入口，目前仅 macOS；语音或文字都行，过程可见，随时可以打断和纠正；还支持屏幕批注（在屏幕上画圈、标出该点哪里）。\n- 为什么快：以前是“截图—分析—再截图”，现在改为整个桌面的实时视频流 + 实时音频输入，省掉语音转文字这一步。\n- 速度数据（OpenAI 自测）：从看到新画面到点击，默认速度快 17 倍，最快模式 26 倍；OSWorld 2.1 上平均任务时间约 11 分钟 → 2 分钟，成功率基本持平。\n- 控制与隐私：动鼠标即夺回控制权；发消息、永久删除文件前会停几秒；点停止键或连按两次 Esc 终止。官方称使用期间不保存屏幕画面和麦克风音频，但安全检查标记出问题时，可能保留对话文字、屏幕文字摘要和操作记录。\n- 谁能用：ChatGPT Mac 客户端的 Pro 用户（欧盟、英国、瑞士除外）和全球 Business Premium；Windows 版“即将推出”，暂无日期。\n- 价格：没有单独收费，计入现有 ChatGPT / Codex 额度；全部额度都用于 Skydive 时，Pro 100 档约每周 5 小时，Pro 500 默认速度约每周 25 小时。\n\n声明：\n- 速度数据（17 倍 / 26 倍、11 分钟 → 2 分钟）均为 OpenAI 自行公布的测试结果，未经独立评测；封面上的“慌了？”只是提问，并无证据表明 Claude 或 Gemini 因此受到冲击。\n- 演示画面取自第三方实测视频（见下方素材出处），已标注并加速；应用切换界面、动画和图标为自制示意，并非官方界面。\n- 开启屏幕控制类功能前，请先关闭包含敏感信息的窗口。\n\n⏱ 章节\n00:00 开场：边说边做，AI 直接操作电脑\n00:11 Skydive 是什么：ChatGPT 桌面端新入口，先登陆 Mac\n00:32 为什么快：从截图轮询到实时视频流\n01:04 官方演示：语音打断与屏幕批注\n01:34 速度数据：17 倍 / 26 倍与 OSWorld 2.1\n02:07 控制权：随时接管、停止与确认\n02:26 隐私：什么会保存，什么不会\n02:49 谁能用、怎么算额度、Windows 何时来\n03:24 总结\n\n🔗 相关链接\n- OpenAI 官方发布页：https://openai.com/index/meet-skydive\n\n🎬 素材出处\n- 演示画面：Max Blade — OpenAI just dropped Skydive (I pushed it to the limits)：https://www.youtube.com/watch?v=xPQhHj4Gprw\n\n🎵 背景音乐\nWholesome — Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attri",
-   "views": 191,
+   "views": 192,
    "short": false,
    "summary": ""
   },
@@ -134,7 +136,7 @@
    "channel": "老马",
    "published": "2026-12-14T15:07:01+00:00",
    "description": "关联推荐：\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\nOpenAI 扩展黎曼猜想论文解读 https://youtu.be/lPL-hx2CKUg\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\nClaude 证伪不变子空间猜想 https://youtu.be/gsd5zF2rhRg\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n声明：本期只是对 OpenAI 公开材料的解读，不对证明是否正确作任何判断。\n重要：本期节奏较快，如需前置知识敬请期待后续视频。\n\n图文版：https://haoyangma.com/posts/openai-arithmetic-tensor-geometry/\n\n勘误：旁白多处把 ζ（zeta）误读为 σ（sigma），位置约在 11:38、12:17–12:21、13:15、13:41。画面与文字中的 ζ 为准。\n\n2026 年 12 月 12 日，OpenAI 在数学研究仓库 openai/math 中公布了十二篇数学研究手稿，其中两篇建立基础理论：《算术张量几何》和《张量与霍奇滤过的阿代尔比较》。这两篇手稿的前身，是 11 月 24 日公布的计算复杂度研究中使用的欧几里得张量几何；12 月，研究人员进一步把整数的整除关系、数域和不同的算术距离引入这套几何理论，相关工具出现在沙努尔猜想、扩展黎曼猜想等同期数论研究的证明过程中。\n\n这期梳理这套理论的主要内容：\n- p 进距离：整数在不同素数下的接近程度，以及整除条件带来的大小冲突\n- 共享索引、矩阵的秩与张量：从两个位置的 0/1 关系到三阶张量\n- 几何泛函：索引的空间位置如何改变数值，以及它对重建张量所需连接资源的限制\n- 算术误差：欧几里得误差与 2 的高次幂整除误差同时出现时的张量近似\n- 《张量与霍奇滤过的阿代尔比较》：局部比较差异的整体约束\n- Family 382：沙努尔猜想、π 与 e 的代数独立性等同期研究\n- 在扩展黎曼猜想证明中的作用，以及 Lean 形式化材料覆盖的范围\n\n补充说明：\n- 本期是对 OpenAI 公开手稿的解读，不对其中结论是否正确作判断；手稿尚未经过同行评审，细节和严格表述请以原手稿为准。\n- 动画说明：数学概念部分为 manim 示意动画，几何模型仅作直观展示，不代表手稿的完整证明。\n\n⏱ 章节\n00:00 开场：OpenAI 公布十二篇数学手稿\n01:04 整数的 p 进距离\n02:30 整除条件与乘积公式\n04:01 共享索引、矩阵与张量\n05:36 张量的空间位置与几何泛函\n06:53 带算术误差的张量近似\n09:50 阿代尔比较与霍奇滤过\n11:26 Family 382：沙努尔猜想与超越性\n12:28 在扩展黎曼猜想证明中的作用\n13:21 Lean 形式化覆盖范围与小结\n\n🔗 相关链接\n- OpenAI 数学研究仓库：https://github.com/openai/math\n\n🖼 图片来源：Sam Altman 照片：TechCrunch，CC BY 2.0，Wikimedia Commons\n\n🎵 背景音乐：沿用第 2 期配乐\n\n#OpenAI #算术张量几何 #张量 #数论 #计算复杂度 #数学 #p进数 #AI",
-   "views": 10544,
+   "views": 10672,
    "short": false,
    "summary": ""
   },
@@ -156,7 +158,7 @@
    "channel": "老马",
    "published": "2026-12-14T01:36:19+00:00",
    "description": "关联推荐：\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\nClaude 证伪不变子空间猜想 https://youtu.be/gsd5zF2rhRg\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n图文版：https://haoyangma.com/posts/openai-extended-riemann-hypothesis/\n\n声明：本期只是对 OpenAI 公开材料的解读，不对证明是否正确作任何判断。论文尚未经过同行评审，细节和严格表述请以原论文为准。\n\n本期不是通俗科普，节奏相对较快：戴德金 ζ 函数、有限域上的曲线、张量、伽罗瓦群、Artin L 函数等前置知识不会在这里展开，本次只梳理论文的思路和公开的验证情况。这些概念之后会在系列视频里陆续单独讲解。\n\n2026 年 12 月，OpenAI 在数学研究仓库 openai/math 中公开了一篇 145 页的论文《The extended Riemann hypothesis for Dedekind zeta functions》，宣称证明了对任意数域成立的扩展黎曼猜想：每个数域 K 的戴德金 ζ 函数，在临界带内的零点都落在实部等于 1/2 的直线上。取 K 为有理数域时，就是黎曼猜想本身。仓库中附带约 20 万行的 Lean 工程，MIT 的 Andrew Sutherland 和滑铁卢大学的 Michael Rubinstein 各自发布了核验报告。\n\n这期梳理这条研究线的主要内容：\n- 素数分布与黎曼猜想：误差项、显式公式与临界线上的零点\n- 戴德金 ζ 函数与扩展黎曼猜想：从整数推广到任意数域\n- Stepanov 方法与 Bombieri 的简化：有限域上代数曲线的有理点计数\n- 迁移到整数：控制对数、范德蒙德行列式与整除次数\n- 张量几何：论文用来承载这些构造的框架\n- 假设零点偏离临界线之后的矛盾，以及推广到任意数域的做法\n- 同期研究与验证情况：Lean 工程、两份核验报告，以及它们检查的范围\n\n补充说明：\n- 动画说明：数学概念部分为 manim 示意动画，几何模型仅作直观展示，不代表论文的完整证明。\n- 外部核验报告检查的是挑战文件中的形式化命题，与纸面论文表述的对应关系需要单独核查。\n\n⏱ 章节\n00:00 开场：OpenAI 公开扩展黎曼猜想论文\n01:02 素数与黎曼猜想\n02:45 戴德金 ζ 函数与扩展黎曼猜想\n03:49 有限域曲线与 Stepanov 方法\n04:54 迁移到整数：控制对数\n06:13 范德蒙德行列式\n07:04 张量几何\n08:50 回到黎曼猜想\n10:08 推广到任意数域\n11:10 同期研究\n11:42 验证情况：Lean 与两份报告\n12:47 千禧年奖金与小结\n\n🔗 相关链接\n- OpenAI 数学研究仓库：https://github.com/openai/math\n- MIT 数学系（Sutherland 核验报告）：https://math.mit.edu/~drew/erh/\n- 滑铁卢大学（Rubinstein 核验报告）：https://mrubinst.gith",
-   "views": 3239,
+   "views": 3273,
    "short": false,
    "summary": ""
   },
@@ -167,7 +169,7 @@
    "channel": "老马",
    "published": "2026-12-13T23:57:35+00:00",
    "description": "关联推荐：\nT3 Code 远程使用 Claude Code https://youtu.be/D0FcUaAOync\nAntigravity CLI 新手教程 https://youtu.be/66VTErlfxW4\nCodex 新手教程 https://youtu.be/HjKHHuV_8G0\nClaude Code 新手教程 https://youtu.be/qXEDagjrqrw\n\n图文版：https://haoyangma.com/posts/nano-banana-3-guide/\n\n12 月 8 日，Google 发布了第三代 Nano Banana（Gemini 里的 AI 生图/修图模型）。这次最大的变化：可以直接选中图片里的某个物体单独修改，还能把物体提取成原生透明背景的 PNG 素材，另外新增了「自定义风格」。这期视频用 Gemini 的真实操作，带你从零上手 Nano Banana 3 的 AI 改图、提取素材和品牌风格，不需要任何基础。\n\n本期内容\n- 图库：Gemini 新增的图片图库，点一个案例就自动填入提示词模板，替换占位内容即可生成；生成前可设置图片比例（共 5 种）\n- 修改工具：生成后点右上角「修改」，左侧有 5 个工具——描述、调整风格、选择、调整大小、清除\n- 选择：AI 自动识别图中对象，可通过左侧列表或图上的光点选中，单独修改描述（例如把冰美式换成冰拿铁）；改完记得检查图片里与商品相关的文字\n- 重新着色：色环手动取色，或直接输入 Hex 色值（例如 #D62828）\n- 清除：可调大小的画笔，涂抹后点对勾确认，删除画面中的物体\n- 提取素材：在「描述」里直接让它提取某个元素并输出透明背景 PNG，下载后可放进剪辑软件或 PPT；也适合做视频贴纸、表情包、网站图标；格式选项里还能切换 GIF 生成动图\n- 自定义风格：添加参考图、logo、产品照片、调色板和字体，在「准则」里用自然语言写设计要求；之后在对话框输入名称引用，就能让杯子、纸袋、菜单等一系列设计保持统一风格\n- 小提示：引用风格后，提示词里记得写「生成一张图片」，否则它可能直接给你写一份设计方案\n\n说明：开头痛点部分为示意动画；教程部分为 Gemini 的实际操作录屏，界面和功能名称以你实际看到的为准；片中的咖啡海报、贴纸、纸杯等均为 AI 生成的示例图。\n\n⏱ 章节\n00:00 痛点：AI 改图总改歪，提取素材总失真\n00:31 Google 发布第三代 Nano Banana\n00:49 打开 Gemini：图库与提示词模板\n01:10 生成咖啡海报，设置图片比例\n01:27 点「修改」：五个编辑工具\n01:36 选择工具：选中物体单独改描述\n02:15 重新着色：色环与 Hex 色值\n02:39 清除工具：涂抹删除物体\n02:50 提取透明背景 PNG 素材\n03:15 贴纸、表情包、图标，以及 GIF\n03:31 自定义风格：品牌配色、字体、logo\n04:16 引用样式生成咖啡纸杯\n04:55 总结\n\n🎵 背景音乐：Wholesome — Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#NanoBanana3 #NanoBanana #Gemini #AI绘画 #AI修图 #透明背景 #教程",
-   "views": 122,
+   "views": 123,
    "short": false,
    "summary": ""
   },
@@ -178,7 +180,7 @@
    "channel": "Asianometry",
    "published": "2026-12-13T23:00:10+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 117611,
+   "views": 118354,
    "short": false,
    "summary": ""
   },
@@ -189,7 +191,7 @@
    "channel": "老马",
    "published": "2026-12-13T14:17:57+00:00",
    "description": "关联推荐：\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\nOpenAI 扩展黎曼猜想论文解读 https://youtu.be/lPL-hx2CKUg\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\nClaude 证伪不变子空间猜想 https://youtu.be/gsd5zF2rhRg\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n图文版：https://haoyangma.com/posts/openai-schanuel-conjecture/\n\n声明：本期只是对 OpenAI 公开材料的解读，不对证明是否正确作任何判断。节目中的相关论文尚未经过同行评审，细节和严格表述请以原论文为准。\n\n本期也不是通俗科普：超越数、单值群、周期、伽罗瓦群、霍奇滤过等前置知识不会在这里展开，只梳理论文的思路和公开的验证情况。这些概念之后会在系列视频里陆续单独讲解。\n\n2026 年 12 月 12 日，OpenAI 在数学研究仓库 openai/math 里一次公开了 12 篇数学论文，其中一篇的标题只有两个单词：Schanuel's conjecture，沙努埃尔猜想。按这篇论文的结论，π、e、ln π、e^π、π^e 这五个数之间，不存在任何非零有理系数多项式关系。\n\n这期梳理这条研究线的主要内容：\n- 超越数与沙努埃尔猜想：埃尔米特、林德曼，以及“n 个线性独立的数，至少 n 个代数独立”\n- 路径积分、单值群与周期：怎样把代数关系变成路径的变换\n- 几何直觉：代数曲线容不下二维的轨道，关系就不能成立\n- 伽罗瓦群、阿代尔比较与霍奇滤过：论文处理一般情形用到的工具\n- 数理逻辑：Macintyre–Wilkie 与指数域的可判定性\n- 验证情况：5993 个 Lean 模块、九组挑战，以及目前还没有覆盖的部分\n\n补充说明：\n- 动画说明：数学概念部分为 manim 示意动画，几何模型仅作直观展示，不代表论文的完整证明。\n- 外部验证报告检查的是挑战文件中的形式化命题，与纸面论文表述的对应关系需要单独核查。\n\n⏱ 章节\n00:00 开场：OpenAI 公开 12 篇数学论文\n01:06 超越数：e 与 π\n01:40 沙努埃尔猜想\n02:19 路径积分与单值群\n03:26 周期与几何模型\n04:29 伽罗瓦群与算术估计\n05:45 数理逻辑：可判定性\n06:26 Lean 验证情况\n07:42 总结与预告\n\n🔗 相关链接\n- OpenAI 数学研究仓库：https://github.com/openai/math\n- MIT 数学系网站（外部验证报告）：https://math.mit.edu/\n\n🖼 封面：沙努埃尔暂无可自由使用的照片，封面用名牌卡代替\n\n🎵 背景音乐：沿用第 2 期配乐\n\n#沙努埃尔猜想 #OpenAI #数学 #超越数 #Lean #AI #数论",
-   "views": 5153,
+   "views": 5172,
    "short": false,
    "summary": ""
   },
@@ -211,7 +213,7 @@
    "channel": "老马",
    "published": "2026-12-12T15:03:07+00:00",
    "description": "图文版：https://haoyangma.com/posts/gpt-6-3-astra/\n\n2026 年 12 月 11 日，OpenAI 发布 GPT-6.3 Astra。这期把官方发布的内容按“能做什么、测得怎么样、花多少钱”讲清楚，演示画面基本取自 OpenAI 官方发布片和发布页。\n\n主要内容：\n- 发布片是怎么做的：模型自己写渲染器、调了几个小时光照，导演 Dominik Kundel 在长文里讲了“先收尾、晚上接着渲染”的经过\n- 持久模式（Persistent mode）：同一个请求最多可持续工作 24 小时；数学研究 78.5% 对 67.3%，KernelGen 1P 76.5% 对 60.8%（对照为最高推理强度）\n- 原生音视频理解：直接处理音频，多帧联合编码压低 token；LVBench 准确率 90.6%，单题费用约 0.26 美元，上一代为 89.5% 和 5.11 美元\n- 代码与工程：Terminal-Bench 4.1、着色器迁移（Vals Code Migration）、3D 转 2D 图纸、PCB 布局布线\n- 网站设计、法律（Astra for Law）、对齐与风险评估\n- 使用方式与价格：API 模型名 gpt-6.3-astra，输入 8 美元、缓存输入 0.40 美元、输出 40 美元（每百万 token）；Vals 统计平均每任务 19.70 美元，上一代为 10.66 美元\n\n补充说明：\n- 评测数据均来自 OpenAI 发布材料及 The Decoder、VentureBeat、Kingy.ai 等媒体报道，属于厂商或第三方首批公布的结果，尚待更多独立验证。\n- 视频中的部分示意图和终端画面为讲解用的自制示意，不是官方界面。\n\n⏱ 章节\n00:00 开场：一条“全是 Astra 做的”发布片\n01:11 发布片是怎么做的\n02:21 持久模式：最多连续工作 24 小时\n03:12 原生音视频理解\n04:16 终端与代码评测\n04:56 供应链、珊瑚礁等演示案例\n05:54 网站设计、着色器、工程设计\n07:13 法律与对齐评估\n08:37 使用方式与价格\n09:38 结语\n\n🔗 相关链接\n- OpenAI 官方发布页：https://openai.com/index/introducing-gpt-6-3-astra\n\n🖼 封面与演示画面：OpenAI 官方发布片 / 发布页截图\n🎵 背景音乐：沿用第 2 期配乐\n\n#GPT63Astra #GPT6 #OpenAI #AI #大模型 #评测",
-   "views": 1488,
+   "views": 1487,
    "short": false,
    "summary": ""
   },
@@ -233,7 +235,7 @@
    "channel": "老马",
    "published": "2026-12-11T21:16:26+00:00",
    "description": "关联推荐：\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\nOpenAI 扩展黎曼猜想论文解读 https://youtu.be/lPL-hx2CKUg\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n图文版：https://haoyangma.com/posts/invariant-subspace-claude-counterexample/\n\n2026 年 12 月 2 日，Anthropic 在 GitHub 的形式化数学仓库里公开了一篇只有五页的论文，署名栏里只有 Claude 和 Anthropic。论文给出了希尔伯特空间不变子空间问题的一个反例，并附有 3640 行 Lean 4 形式化证明；按 Anthropic 公布的材料，主定理也通过了外部证明检查器的验证。目前这份工作尚未经过同行评审，数学界还会对形式化命题、证明和构造方法做进一步研究。\n\n这期不直接讲证明，而是从潮汐讲起，一步步搭出这道题所需要的概念：\n- 潮汐与三角函数：两个周期略有不同的波，为什么会出现大潮和小潮\n- 坐标系与希尔伯特空间：把整条函数曲线当作一个向量\n- 函数相乘与有界线性算子：积化和差，以及“算子”“线性”“有界”分别是什么意思\n- 不变子空间：有限维里一定存在，无限维里呢？\n- 反例的构造：不断复制有限维模块并加入可控的微扰\n- 回顾：人类的认知工具，以及 AI 参与数学探索之后\n\n补充说明：\n- 动画说明：数学概念部分为 manim 示意动画；潮汐周期等数值为简化模型，仅作直观展示。\n- 视频对反例构造只做思路层面的概述，细节请以原论文为准。\n\n⏱ 章节\n00:00 开场：一篇署名 Claude 的论文\n00:22 潮汐与三角函数\n04:15 坐标系与希尔伯特空间\n06:43 函数相乘与有界线性算子\n09:25 不变子空间\n12:18 反例与 Lean 验证\n13:21 回顾与思考\n\n🔗 相关链接\n- 论文与 Lean 形式化证明：https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces\n\n🖼 封面照片：David Hilbert（1912 年前），公有领域，有裁剪\nhttps://commons.wikimedia.org/wiki/File:Hilbert.jpg\n\n🎵 背景音乐：沿用第 2 期配乐\n\n#不变子空间 #Claude #Anthropic #数学 #希尔伯特空间 #Lean #AI",
-   "views": 2198,
+   "views": 2200,
    "short": false,
    "summary": ""
   },
@@ -244,7 +246,7 @@
    "channel": "Asianometry",
    "published": "2026-12-10T23:00:06+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 196264,
+   "views": 197151,
    "short": false,
    "summary": ""
   },
@@ -266,7 +268,7 @@
    "channel": "老马",
    "published": "2026-12-09T09:53:30+00:00",
    "description": "关联推荐：\nNano Banana 3 新手教程 https://youtu.be/n7KrmMpkvBI\nAntigravity CLI 新手教程 https://youtu.be/66VTErlfxW4\nCodex 新手教程 https://youtu.be/HjKHHuV_8G0\nClaude Code 新手教程 https://youtu.be/qXEDagjrqrw\n\n图文版：https://haoyangma.com/posts/t3-code-3-minute-guide/\n\nClaude 账号被封、远程桌面太麻烦、出门又背不动台式机？这期花几分钟带你上手开源工具 T3 Code：让 Agent 固定跑在家里的台式机或远程的 Mac mini 上，你用自己的电脑或手机，通过聊天框就能远程操作 Claude Code / Codex。\n\n本期内容\n- 安装：装在实际运行 Agent 的那台电脑上；已登录 Claude Code 或 Codex 的话直接可用\n- 添加项目、新建对话，切换 Agent、模型、思考强度和权限模式\n- 远程访问：设置 → Sharing & Access，登录 T3 Connect 后开启\n- 电脑浏览器访问 app.t3.codes，或用手机 App 接着干活、授权权限\n- 后台长期运行：安装 CLI 后在终端输入 t3 up\n- 注意：干活的电脑不能关机或睡眠；目前免费账号支持连接三台主机\n\n关于封号：读写文件、执行命令和向 Anthropic 发送模型请求都在运行 Agent 的那台电脑上完成，换操作设备不会改变运行环境。这只是有助于降低风险（claude code 防封号思路之一），不保证不封号，请遵守 Anthropic 的使用条款。\n\n说明：片中界面为示意动画，按实际操作流程绘制，项目与任务内容为示例；功能与额度以官方当前版本为准。\n\n⏱ 章节\n00:00 账号被封与远程桌面的麻烦\n00:35 开源工具 T3 Code\n01:08 安装\n01:30 添加项目与新建对话\n01:56 开启远程访问\n02:11 在自己的电脑上操作\n02:55 出门用手机接着干\n03:13 注意事项\n03:44 总结\n\n🎵 背景音乐：Wholesome — Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n#T3Code #ClaudeCode #Codex #AI编程 #远程开发 #开源",
-   "views": 190,
+   "views": 191,
    "short": false,
    "summary": ""
   },
@@ -277,7 +279,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-12-08T14:10:18+00:00",
    "description": "🔹 內容綱要\n00:00 AI 時代的隱私風險\n01:28 Google 各入口的隱私規範差異\n01:57 設定 Gmail 智慧功能\n03:22 管理 Workspace 智慧功能\n04:30 設定圖片載入前先詢問\n05:30 關閉 Gemini 模型訓練設定\n06:11 檢查 Gemini 連結的應用程式\n06:47 停用搜尋服務記錄的 AI 訓練\n07:42 取消搜尋服務的內容應用程式連結\n08:42 依個人需求選擇隱私設定\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Gmail #Google #隱私 #Gemini",
-   "views": 109684,
+   "views": 109806,
    "short": false,
    "summary": ""
   },
@@ -288,7 +290,7 @@
    "channel": "老马",
    "published": "2026-12-08T11:10:29+00:00",
    "description": "关联推荐：\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\nOpenAI 扩展黎曼猜想论文解读 https://youtu.be/lPL-hx2CKUg\nClaude 证伪不变子空间猜想 https://youtu.be/gsd5zF2rhRg\n四维光滑庞加莱猜想 https://youtu.be/tg4FIBmITHI\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n图文版：https://haoyangma.com/posts/abc-conjecture-claude-alpoge/\n\n2026 年 12 月 7 日，Anthropic 的数学家 Levent Alpöge 在 X 上公布了一份研究成果清单：abc 猜想、Szpiro 猜想、有效版 Roth 定理、有效版 Mordell 猜想、Vojta 猜想等。按他的说法，这些成果由他和一名合作者完成，过程中大量使用了 Claude。\n\n目前这还只是一项声明：公开的 41 个 Lean 文件只给出定理陈述，证明处是 sorry 占位符，完整证明和核心定义尚未公布，外界无法检验。\n\n这期从一个加法等式讲起：\n- 根基与品质因子：为什么 3 + 125 = 128 值得研究\n- abc 猜想在说什么：高品质的三元组只能有有限多个\n- 难在哪里：加法会打乱整数的质因数结构\n- 推出费马大定理：几步不等式就能限制指数 n\n- 望月新一与 IUT：2012 年的证明声明，以及与 Scholze、Stix 的分歧\n- 另一条路线：射影直线、高度、亏格、Faltings 定理与 Vojta 猜想\n- Lean 里的 sorry：能通过编译，不等于已经证明\n- 新定义与 AI：Alpöge 所说的\"正确的定义\"意味着什么\n\n补充说明：视频中提到的不变子空间反例（12 月 2 日公布）附有论文和 Lean 形式化证明，但尚未经过同行评审。\n\n动画说明：数学概念部分为 manim 示意动画；散点图用的是 c ≤ 20000 范围内实际算出的三元组，仅作直观展示，不能说明\"有限多个\"。\n\n⏱ 章节\n00:00 开场：一份惊人的成果清单\n00:42 从 3 + 125 说起\n01:46 abc 猜想\n02:43 难在哪里\n03:27 推出费马大定理\n04:53 望月新一与 IUT\n05:46 另一条路线\n06:59 高度与亏格\n09:54 Vojta 猜想\n11:21 现在能检查什么\n12:10 新定义与 AI\n13:46 结尾\n\n🔗 相关链接\n- Alpöge 的公告：https://x.com/__alpoge__/status/2130080183470411888\n- 公开的定理陈述（Lean）：http://alpo.ge/statements_only.tar.gz\n- Scholze、Stix《Why abc is still a conjecture》：https://www.math.uni-bonn.de/people/scholze/WhyABCisStillaConjecture.pdf\n- 不变子空间反例（论文与 Lean）：https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces\n\n🖼 封面照片：Joseph Oesterlé",
-   "views": 15487,
+   "views": 15493,
    "short": false,
    "summary": ""
   },
@@ -310,7 +312,7 @@
    "channel": "Asianometry",
    "published": "2026-12-06T23:00:08+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 875318,
+   "views": 878167,
    "short": false,
    "summary": ""
   },
@@ -343,7 +345,7 @@
    "channel": "老马",
    "published": "2026-12-06T11:50:16+00:00",
    "description": "关联推荐：\nAI 时代该如何学习：出题能力 https://youtu.be/Kja-qhuseVI\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n如果你在 2022 年还没学会画画，2025 年还没学会写代码，2026 年还没学会剪辑——恭喜你，你可能永远也不需要学会了。\n\n过去，越早学习一项技能，优势越大；但在 AI 时代，情况似乎反了过来：学得越慢，反而学得越快。\n\n这一期，我们从古腾堡印刷机、纽科门蒸汽机、打字机和火绳枪讲起，借助凡勃伦《德意志帝国与工业革命》与格申克龙的“后发优势”，看技术如何一次次改写技能的价值；再追问一个更根本的变化：当技能可以被封装进 AI 模型、被无数人同时调用，“努力学习、积累技能 = 竞争优势”这个等式，还能成立多久？\n\n【时间轴】\n0:00 AI 时代：学得越慢，反而学得越快\n0:57 历史在重演：印刷机、蒸汽机、打字机、火绳枪\n2:00 领先的代价：凡勃伦与后发优势\n3:33 规则在改写：技术周期短于学习周期\n5:05 技能的稀缺：几千年的人才供给约束\n6:26 技能被封装：模型学会一次，人人可用\n8:20 等式还成立吗？\n\n【参考资料】\n• Thorstein Veblen, \"Imperial Germany and the Industrial Revolution,\" 1915\n• Alexander Gerschenkron, \"Economic Backwardness in Historical Perspective,\" 1962\n\n【图片与影像来源】\n• Michael Hundt, \"Ein new Kůnstliches Fechtbuch im Rappier,\" 1611, Fig. 100 · Herzog August Bibliothek Wolfenbüttel / Wiktenauer，CC BY-SA\n• Wikimedia Commons：古腾堡印刷机（CC0 / CC BY-SA 4.0）· Sholes & Glidden 打字机（CC BY-SA 4.0）· 纽科门蒸汽机动画 by Emoscopes（CC BY 2.5）· 15 世纪板甲（CC BY 2.0）· 1521 卡斯蒂利亚士兵（CC BY-SA 4.0）\n• Veblen 1915 原书扫描（Cornell / Internet Archive）· Linotype 1900 广告 · 切里尼奥拉战役版画：公有领域\n• Internet Archive：Linotype 教学片 1960 · NPS 火绳枪演示：公有领域\n• DALL·E 2（OpenAI）、Claude（Anthropic）产品演示片段：评论引用\n• Wikipedia “Vibe coding” 词条截图：CC BY-SA 4.0\n• 片中示意图表与软件界面小样为自制\n\n#AI #学习方法 #后发优势 #终身学习 #AI时代",
-   "views": 297,
+   "views": 300,
    "short": false,
    "summary": ""
   },
@@ -365,7 +367,7 @@
    "channel": "老马",
    "published": "2026-12-05T09:15:32+00:00",
    "description": "关联推荐：\nClaude 证伪不变子空间猜想 https://youtu.be/gsd5zF2rhRg\nClaude 宣称证明 abc 猜想 https://youtu.be/zLrLICW9hC4\nOpenAI 算术张量几何解读 https://youtu.be/yh4JzCBu6kk\nOpenAI 沙努埃尔猜想论文解读 https://youtu.be/ZR4vZSY4xYU\nOpenAI 扩展黎曼猜想论文解读 https://youtu.be/lPL-hx2CKUg\n用小学减法推出香农熵公式 https://youtu.be/8883KNx2zNM\n\n图文版：https://haoyangma.com/posts/openai-exotic-four-sphere/\n\n2026 年 12 月 4 日，OpenAI 在 GitHub 的 openai/math 仓库公开了六篇数学论文，共 465 页，声称构造出了\"奇异四维球面\"：一个在拓扑上与标准四维球面 S⁴ 相同、在光滑意义上却不同的空间。如果成立，四维光滑庞加莱猜想就被推翻了。\n\n这期从零讲起：\n- **怎样判断一个空间是不是球面**：拓扑学看的是连续变形下不变的性质\n- **维度与百年历史**：庞加莱 1904 年提出问题；弗里德曼 1982 年解决四维拓扑版；佩雷尔曼 2002–2003 年解决三维版\n- **拓扑 vs 光滑**：同胚不等于微分同胚，这就是\"奇异\"的来源\n- **路线一：Khovanov 同调**——177 页主论文 + 90 页配套论文，用结理论的代数信息区分光滑结构\n- **路线二：非阿贝尔单极子计数**——在连通和下研究计数不变量，声称存在无穷多个奇异四维球面，并精确算出其中一个的亚马贝不变量 −8√2π\n- **Lean 形式化**：只覆盖\"猜想为假\"这一个结论，且证明路线与论文不同；合并 PR 写明 \"Lean and Comparator were not run as part of preparing this PR\"\n- **还没确认**：目前没有查到独立数学专家的完整审查报告。该仓库 2026 年 10 月 7 日曾因符号错误撤回 3 篇论文，并另外修订 14 篇\n\n动画说明：数学概念部分（拓扑变形、维度、微分同胚、结与 Khovanov 同调、方程解计数、连通和等）为 manim 示意动画；论文页、GitHub 页面、维基百科页面均为原文截图。\n\n⏱ 章节\n00:00 开场：六篇论文，465 页\n00:37 怎样判断一个空间是不是球面\n01:32 维度与百年历史\n02:18 拓扑结构 vs 光滑结构\n03:08 为什么这个问题重要\n03:39 路线一：Khovanov 同调\n05:06 路线二：非阿贝尔单极子计数\n05:59 另外两篇论文与 Lean 形式化\n06:47 数学界确认了吗\n07:42 对 AI 意味着什么\n08:13 结尾\n\n🔗 相关链接\n- OpenAI 数学仓库：https://github.com/openai/math\n- 本次合并 PR：https://github.com/openai/math/pull/7\n- Lean 覆盖范围说明：https://github.com/openai/math/blob/main/lean/docs/381.md\n- 仓库更新记录：https://github.com/openai/math/blob/main/history.md\n\n🎵 背景音乐：沿用第 2 期配乐\n\n# ",
-   "views": 8690,
+   "views": 8714,
    "short": false,
    "summary": ""
   },
@@ -387,7 +389,7 @@
    "channel": "Asianometry",
    "published": "2026-12-03T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 281013,
+   "views": 282506,
    "short": false,
    "summary": ""
   },
@@ -398,7 +400,7 @@
    "channel": "Asianometry",
    "published": "2026-11-29T23:00:24+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 977729,
+   "views": 979638,
    "short": false,
    "summary": ""
   },
@@ -431,7 +433,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-11-26T15:15:45+00:00",
    "description": "🔹 內容綱要\n00:00 Claude 簡介\n01:37 設定個人偏好與記憶\n02:18 選擇模型與權限模式\n04:18 提問公式和常用技巧\n06:11 建立專案工作空間\n07:18 成品 (Artifacts) 與白板\n08:45 使用子代理進行研究\n09:12 連接電子郵件與日曆\n10:22 建立技能 (Skills)\n12:00 設定排程任務\n12:46 試算表與文綿編輯\n15:42 建立設計系統與製作簡報\n18:05 製作數據儀表板\n19:07 整理側邊欄區段\n19:36 瀏覽器自動操作\n21:02 透過 MCP 連接圖片生成\n21:57 製作網頁設計稿\n23:49 建立 CLAUDE.md\n24:47 部署網站\n25:56 遠端控制\n26:32 建立 Hook 自動執行指令\n27:32 建立程式碼動畫\n\n🔹 網站連結\nClaude https://claude.ai/\nChatGPT https://chatgpt.com/\nMagnific https://www.magnific.com/\nVercel https://vercel.com/\nFuturepedia 動畫範本 https://www.futurepedia.io/resources/ai-style-atlas/view\nElevenlabs https://elevenlabs.io/\n\n🔹 教學資源\n練習檔 https://papayaclass.s.gy/AwNNEo\n提示詞 https://papayaclass.pages.dev/p/rngyb8\n\n🔹 參考素材\nhttps://dribbble.com/shots/16792218-Inc-Surance-Presentation-Pitch-Deck\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Claude #AI #Agent #代理 #助理 #Code",
-   "views": 449071,
+   "views": 449696,
    "short": false,
    "summary": ""
   },
@@ -464,7 +466,7 @@
    "channel": "Asianometry",
    "published": "2026-11-22T23:00:22+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 428556,
+   "views": 428664,
    "short": false,
    "summary": ""
   },
@@ -475,7 +477,7 @@
    "channel": "Asianometry",
    "published": "2026-11-19T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 208426,
+   "views": 208518,
    "short": false,
    "summary": ""
   },
@@ -497,7 +499,7 @@
    "channel": "Asianometry",
    "published": "2026-11-15T23:00:35+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 309312,
+   "views": 309427,
    "short": false,
    "summary": ""
   },
@@ -508,7 +510,7 @@
    "channel": "Asianometry",
    "published": "2026-11-12T23:00:39+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 679502,
+   "views": 679974,
    "short": false,
    "summary": ""
   },
@@ -519,7 +521,7 @@
    "channel": "Asianometry",
    "published": "2026-11-08T23:00:32+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 203332,
+   "views": 203437,
    "short": false,
    "summary": ""
   },
@@ -541,7 +543,7 @@
    "channel": "Asianometry",
    "published": "2026-11-06T23:00:05+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 18140,
+   "views": 18148,
    "short": true,
    "summary": ""
   },
@@ -552,7 +554,7 @@
    "channel": "Asianometry",
    "published": "2026-11-05T23:00:34+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 12247,
+   "views": 12262,
    "short": true,
    "summary": ""
   },
@@ -563,7 +565,7 @@
    "channel": "Asianometry",
    "published": "2026-11-04T23:00:26+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry",
-   "views": 11891,
+   "views": 11894,
    "short": true,
    "summary": ""
   },
@@ -574,7 +576,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-11-04T08:36:03+00:00",
    "description": "🔹 內容綱要\n00:00 Audacity 4.0 簡介\n01:10 設定裝置並錄音\n02:45 移除背景噪音\n03:37 使用噪音閘門處理串音\n04:42 修剪音訊片段\n07:44 使用壓縮器與增幅調整音量\n08:55 使用曲線等化器改善人聲\n10:19 新增標籤規劃片頭\n12:09 使用波封工具調整音量\n12:46 加入殘響與延遲效果\n13:26 改變人聲音高\n14:43 響度正規化與限制器\n\n🔹 網站連結\nAudacity https://www.audacityteam.org/\n\n🔹 練習檔下載\nhttps://papayaclass.s.gy/MMRPxf\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Audacity #音訊剪輯 #軟體 #Audio",
-   "views": 97968,
+   "views": 97980,
    "short": false,
    "summary": ""
   },
@@ -585,7 +587,7 @@
    "channel": "Asianometry",
    "published": "2026-11-03T04:00:28+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry",
-   "views": 16909,
+   "views": 16914,
    "short": true,
    "summary": ""
   },
@@ -607,7 +609,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-10-20T13:38:14+00:00",
    "description": "🔹 內容綱要\n00:00 Grok Bot 下載與安裝\n01:31 建立 Bot 與授權 Google 服務\n03:16 更換 Bot 頭像\n04:03 整理 Bot 與分區\n05:31 全域記憶與個別記憶\n06:41 設定每日排程任務\n08:13 整理電腦中的本機檔案\n09:47 建立群組聊天\n13:15 設定自訂規則\n13:39 設定專屬信箱與 Gmail 轉寄\n14:46 將流程儲存成技能\n\n🔹 網站連結\nGrok Bot 下載 https://x.ai/bot\nGoogle AI Studio https://aistudio.google.com/\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Grok #Bot #AI #Agent #助理",
-   "views": 601202,
+   "views": 601317,
    "short": false,
    "summary": ""
   },
@@ -618,7 +620,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-10-08T05:08:55+00:00",
    "description": "🔹 內容綱要\n00:00 Power Query 功能簡介\n02:15 匯入活頁簿\n03:07 轉置表格\n04:59 取消其他資料行的樞紐\n05:22 認識資料類型與錯誤處理\n06:33 從範例建立新欄位\n07:07 重複與參考查詢\n07:51 合併查詢\n08:36 修剪多餘空白\n09:26 新增自訂公式欄\n11:31 用左方反向合併找出錯誤值\n13:00 匯入資料夾到 Power Query\n14:10 附加查詢建立流水帳\n15:30 新增資料條件欄\n16:58 載入至 Excel 與樞紐分析表\n17:52 重新整理更新資料\n\n🔹 練習檔下載\nhttps://papayaclass.s.gy/UowOg7\n\n🔹 網站連結\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Excel #PowerQuery",
-   "views": 154860,
+   "views": 154884,
    "short": false,
    "summary": ""
   },
@@ -640,7 +642,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-09-28T02:08:26+00:00",
    "description": "🔹 內容綱要\n00:00 設定專案資料夾\n02:27 設計 App 圖示\n03:17 提出 App 功能需求\n05:44 將專案納入 Git 版本管理\n07:11 雲端空間註冊和申請金鑰\n11:16 App 功能測試\n13:15 修改和新增 App 功能\n\n🔹 提示詞連結\nhttps://papayaclass.s.gy/ogpU2y\n\n🔹 網站連結\nClaude https://claude.ai/\nChatGPT https://chatgpt.com/\nGitHub https://github.com/\nGitHub CLI https://cli.github.com/\nGoogle AI Studio https://aistudio.google.com/\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Claude #line #AI #VibeCoding #Vibe #NoCode #Gemini #GitHub #App開發",
-   "views": 389721,
+   "views": 389760,
    "short": false,
    "summary": ""
   },
@@ -651,7 +653,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-09-16T14:08:41+00:00",
    "description": "🔹 內容綱要\n00:00 安裝 God's Eye View 專案\n01:58 顯示 3D 擬真模型\n02:45 廣播電台圖層\n03:21 人造衛星圖層\n04:03 太空任務圖層\n04:36 地震與海底電纜圖層\n05:14 道路車流圖層\n06:21 路口監視器圖層\n07:38 即時航班圖層\n08:44 AI 語音助理\n\n🔹 網站連結\n上帝之眼專案網頁 https://github.com/bilawalsidhu/gods-eye-view\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #GodsEyeView #開源 #GitHub #地圖 #地球 #AI",
-   "views": 293872,
+   "views": 293877,
    "short": false,
    "summary": ""
   },
@@ -662,7 +664,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-09-09T04:22:56+00:00",
    "description": "🔹 內容綱要\n00:00 下載與安裝 ComfyUI\n01:50 套用內建範本\n02:44 畫布基本操作\n05:02 生成圖片\n06:31 生成音樂\n08:07 生成影片\n10:46 將 Claude 連接到 ComfyUI\n\n🔹 網站連結\nComfyUI 官網 https://comfy.org/\nComfy MCP 安裝 https://comfy.org/mcp/\nClaude 桌面版下載 https://claude.com/download\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #ComfyUI #AI #Agent #MCP #ChatGPT #Claude",
-   "views": 224991,
+   "views": 225021,
    "short": false,
    "summary": ""
   },
@@ -684,7 +686,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-08-21T06:05:47+00:00",
    "description": "🔹 內容綱要\n00:00 Claude Design 簡介\n01:16 技巧 1：建立設計系統 (Design System)\n04:14 技巧 2：動畫調整 (時間軸/排版/文字/轉場)\n06:49 技巧 3：素材提供 (點陣圖/向量圖/數據檔)\n09:32 技巧 4：提供動畫範本\n10:14 技巧 5：製作螢幕操作動畫\n11:21 技巧 6：製作 B-Roll 動畫/子母視窗效果\n\n🔹 網站連結\nClaude Design https://claude.ai/design\nPinterest https://www.pinterest.com/\nRemotion 設計範本 https://www.reactvideoeditor.com/remotion-templates/\nGemini https://gemini.google.com/\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #ClaudeDesign #Claude #動畫 #簡報 #Remotion",
-   "views": 95654,
+   "views": 95665,
    "short": false,
    "summary": ""
   },
@@ -695,7 +697,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-08-10T05:35:49+00:00",
    "description": "🔹 內容綱要\n00:00 設定專案資料夾\n01:48 取得 API 金鑰\n04:25 建立生成圖片技能\n07:15 自動優化提示詞\n08:20 加入生成影片技能\n11:13 將技能改造成桌面版 App\n\n🔹 網站連結\nClaude 桌面版下載 https://claude.com/download\nChatGPT 桌面版下載 https://chatgpt.com/zh-Hant/download/\nFAL AI 官網 https://fal.ai/\n提示詞範例 https://papayaclass.s.gy/znBfLs\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Claude #ChatGPT #Skill #技能 #FAL #AI",
-   "views": 151778,
+   "views": 151802,
    "short": false,
    "summary": ""
   },
@@ -717,7 +719,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-07-22T04:52:39+00:00",
    "description": "🔹 內容綱要\n00:00 (1) 專案資料夾與檔案管理\n06:10 (2) 程式碼提示與大綱導覽\n07:54 (3) 擴充套件安裝與管理\n11:18 (4) 程式碼搜尋與取代\n14:24 (5) 程式碼執行與偵錯\n17:25 (6) Git 版本控制\n20:07 (7) GitHub Copilot 與 AI 助理\n\n🔹 網站連結\nVS Code 官網 https://code.visualstudio.com/\nGitHub https://github.com/\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #VSCode #程式 #開發 #網頁 #AI #Git #GitHub",
-   "views": 138533,
+   "views": 138562,
    "short": false,
    "summary": ""
   },
@@ -728,7 +730,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-07-08T12:32:01+00:00",
    "description": "🔹 內容綱要\n00:00 Obsidian 安裝與基本操作\n03:31 建立 Obsidian 範本\n04:36 建立頁面連結\n08:22 管理反向連結\n10:13 顯示關聯圖\n11:02 LLM Wiki 基本觀念和架構設定\n13:08 將 Codex 連結到 Obsidian\n14:23 安裝 Obsidian Web Clipper\n15:58 設定 LLM 排程\n17:16 建立 HTML 資訊圖表\n\n🔹 網站連結\nObsidian 官網 https://obsidian.md/\nCodex 下載 https://openai.com/zh-Hant/codex/\nObsidian Web Clipper https://bit.ly/4vaDp5y\nLLM Wiki 提示詞 https://bit.ly/4xZUNMH\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Obsidian #筆記 #LLM #Wiki #AI #第二大腦",
-   "views": 301987,
+   "views": 302128,
    "short": false,
    "summary": ""
   },
@@ -750,7 +752,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-06-23T13:14:13+00:00",
    "description": "🔹 內容綱要\n00:00 開場白\n00:44 安裝 Record & Replay 外掛\n01:25 範例 1\n03:33 範例 2\n\n🔹 網站連結\nCodex 下載 https://openai.com/zh-Hant/codex/\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Codex #Record&Replay #巨集",
-   "views": 63659,
+   "views": 63665,
    "short": false,
    "summary": ""
   },
@@ -772,7 +774,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-06-14T12:54:14+00:00",
    "description": "🔹 內容綱要\n00:00 Hermes Agent 簡介\n01:41 Hermes Agent 安裝 (本機 + 雲端)\n05:52 將 Hermes 串接到 Telegram\n09:01 Hermes 的記憶系統\n11:08 串接 OpenRouter AI 模型\n12:46 Hermes 網頁搜尋功能\n13:51 Subagent (子代理)\n14:33 串接 Google Workspace\n17:15 設定排程\n17:59 語音模式\n19:05 建立和安裝 Skills (技能)\n22:13 生成圖片和影片\n24:29 串接外部工具 (Notion)\n26:23 Hermes 備份與防火牆設定\n\n🔹 網站連結\nHermes https://hermes-agent.nousresearch.com/desktop\nHostinger https://www.hostinger.com/\nTelegram https://desktop.telegram.org/\nOpenRouter https://openrouter.ai/\nTavily https://www.tavily.com/\nGoogle Cloud https://console.cloud.google.com/\nHermes Skills 列表 https://hermes-agent.nousresearch.com/docs/skills\nNotion API https://app.notion.com/developers/connections\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Hermes #AI #Hostinger #OpenRouter #Telegram #Agent",
-   "views": 323643,
+   "views": 323699,
    "short": false,
    "summary": ""
   },
@@ -794,7 +796,7 @@
    "channel": "PAPAYA 電腦教室",
    "published": "2026-05-20T12:13:30+00:00",
    "description": "🔹 內容綱要\n00:00 Codex 下載與安裝\n01:15 設定專案資料夾和 AGENTS.md\n04:08 檔案管理與文件編輯\n06:43 建立技能 (Skills)\n10:27 安裝外掛程式 (Plugins)\n11:18 生成圖片與合併列印\n12:32 電子郵件管理\n13:27 製作 HTML 儀表板\n14:33 設定自動化排程\n15:27 網站建立與部署\n\n🔹 網站連結\nCodex 下載 https://chatgpt.com/zh-Hant/download/\nSkills 市集網站 https://claudemarketplaces.com/\nNetlify 快速網站部署 https://www.netlify.com/\n提示詞範例 https://bit.ly/4fmIFOX\n\n🔹 請 Papaya 喝咖啡 ☕️\nhttps://buymeacoffee.com/papayaclass\n\n🔹 頻道會員影片目錄\nhttps://bit.ly/3PaC4Jj\n\n#教學 #Codex #ChatGPT #AI_Agent #AI助理",
-   "views": 819821,
+   "views": 819860,
    "short": false,
    "summary": ""
   },
@@ -893,7 +895,7 @@
    "channel": "牧霧人 WOOMOOZOO",
    "published": "2024-11-10T11:22:52+00:00",
    "description": "S7的加里歐飛了7年，S14完美落地。\n恭喜FAKER第五冠🏆🏆🏆🏆🏆",
-   "views": 402642,
+   "views": 403477,
    "short": false,
    "summary": ""
   },
@@ -1014,7 +1016,7 @@
    "channel": "牧霧人 WOOMOOZOO",
    "published": "2022-11-05T09:49:26+00:00",
    "description": "今年世界賽太好看了，DEFT太有話題性了。\n\n― ― ― ― ― ― ― ― ― ―\n\n🦙恭喜DRX奪冠!🦙 🏆✨\n\n\n#駝 vs GOAT\n#麻浦高中對決\n#老四逆襲\n#主堡差一下，讓二追三\n#DEFT手刃無數前隊友(?",
-   "views": 17950,
+   "views": 17951,
    "short": false,
    "summary": ""
   },
