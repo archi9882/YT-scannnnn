@@ -1,41 +1,47 @@
 {
- "updated": "2026-12-28T22:38:06.100Z",
+ "updated": "2026-12-29T07:19:01.803Z",
  "channels": [
   {
    "url": "https://www.youtube.com/@Asianometry",
    "id": "UC1LpsuAUaKoMzzJSEt5WImw",
    "name": "Asianometry",
-   "ok": true
+   "ok": false,
+   "error": "feed UC1LpsuAUaKoMzzJSEt5WImw: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/channel/UCbIeBdHsfTpHsICZy59ZzhA",
    "id": "UCbIeBdHsfTpHsICZy59ZzhA",
    "name": "马克的技术工作坊",
-   "ok": true
+   "ok": false,
+   "error": "feed UCbIeBdHsfTpHsICZy59ZzhA: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@woomoozoo",
    "id": "UChShdDi_Q9Jk7NuuHpqEfDw",
    "name": "牧霧人 WOOMOOZOO",
-   "ok": true
+   "ok": false,
+   "error": "feed UChShdDi_Q9Jk7NuuHpqEfDw: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@aisuperdomain",
    "id": "UCIomFkAj4Vq_rGX2Jot7D8A",
    "name": "AI超元域",
-   "ok": true
+   "ok": false,
+   "error": "feed UCIomFkAj4Vq_rGX2Jot7D8A: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/channel/UClS6pCZv-8v8j5TsrBVSZJw",
    "id": "UClS6pCZv-8v8j5TsrBVSZJw",
    "name": "老马",
-   "ok": true
+   "ok": false,
+   "error": "feed UClS6pCZv-8v8j5TsrBVSZJw: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@papayaclass",
    "id": "UCdEpz2A4DzV__4C1x2quKLw",
    "name": "PAPAYA 電腦教室",
-   "ok": true
+   "ok": false,
+   "error": "feed UCdEpz2A4DzV__4C1x2quKLw: HTTP 503"
   }
  ],
  "videos": [
