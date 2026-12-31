@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:42:46.052Z",
+ "updated": "2026-12-31T06:39:14.291Z",
  "channels": [
   {
    "url": "https://www.youtube.com/@Asianometry",
@@ -11,31 +11,36 @@
    "url": "https://www.youtube.com/channel/UCbIeBdHsfTpHsICZy59ZzhA",
    "id": "UCbIeBdHsfTpHsICZy59ZzhA",
    "name": "马克的技术工作坊",
-   "ok": true
+   "ok": false,
+   "error": "feed UCbIeBdHsfTpHsICZy59ZzhA: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@woomoozoo",
    "id": "UChShdDi_Q9Jk7NuuHpqEfDw",
    "name": "牧霧人 WOOMOOZOO",
-   "ok": true
+   "ok": false,
+   "error": "feed UChShdDi_Q9Jk7NuuHpqEfDw: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@aisuperdomain",
    "id": "UCIomFkAj4Vq_rGX2Jot7D8A",
    "name": "AI超元域",
-   "ok": true
+   "ok": false,
+   "error": "feed UCIomFkAj4Vq_rGX2Jot7D8A: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/channel/UClS6pCZv-8v8j5TsrBVSZJw",
    "id": "UClS6pCZv-8v8j5TsrBVSZJw",
    "name": "老马",
-   "ok": true
+   "ok": false,
+   "error": "feed UClS6pCZv-8v8j5TsrBVSZJw: HTTP 503"
   },
   {
    "url": "https://www.youtube.com/@papayaclass",
    "id": "UCdEpz2A4DzV__4C1x2quKLw",
    "name": "PAPAYA 電腦教室",
-   "ok": true
+   "ok": false,
+   "error": "feed UCdEpz2A4DzV__4C1x2quKLw: HTTP 503"
   }
  ],
  "videos": [
@@ -68,7 +73,7 @@
    "channel": "Asianometry",
    "published": "2026-12-27T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 86045,
+   "views": 87507,
    "short": false,
    "summary": ""
   },
@@ -156,7 +161,7 @@
    "channel": "Asianometry",
    "published": "2026-12-20T23:00:39+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 201464,
+   "views": 202108,
    "short": false,
    "summary": ""
   },
@@ -211,7 +216,7 @@
    "channel": "Asianometry",
    "published": "2026-12-17T23:00:21+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 205290,
+   "views": 205651,
    "short": false,
    "summary": ""
   },
@@ -310,7 +315,7 @@
    "channel": "Asianometry",
    "published": "2026-12-13T23:00:10+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 138264,
+   "views": 138439,
    "short": false,
    "summary": ""
   },
@@ -376,7 +381,7 @@
    "channel": "Asianometry",
    "published": "2026-12-10T23:00:06+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 215930,
+   "views": 216098,
    "short": false,
    "summary": ""
   },
@@ -420,7 +425,7 @@
    "channel": "Asianometry",
    "published": "2026-12-06T23:00:08+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 980226,
+   "views": 981853,
    "short": false,
    "summary": ""
   },
@@ -464,7 +469,7 @@
    "channel": "Asianometry",
    "published": "2026-12-03T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 325873,
+   "views": 326604,
    "short": false,
    "summary": ""
   },
@@ -475,7 +480,7 @@
    "channel": "Asianometry",
    "published": "2026-11-29T23:00:24+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 1008968,
+   "views": 1009855,
    "short": false,
    "summary": ""
   },
@@ -530,7 +535,7 @@
    "channel": "Asianometry",
    "published": "2026-11-22T23:00:22+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 432809,
+   "views": 432889,
    "short": false,
    "summary": ""
   },
@@ -541,7 +546,7 @@
    "channel": "Asianometry",
    "published": "2026-11-19T23:00:31+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 211174,
+   "views": 211257,
    "short": false,
    "summary": ""
   },
@@ -552,7 +557,7 @@
    "channel": "Asianometry",
    "published": "2026-11-15T23:00:35+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 312545,
+   "views": 312584,
    "short": false,
    "summary": ""
   },
@@ -563,7 +568,7 @@
    "channel": "Asianometry",
    "published": "2026-11-12T23:00:39+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 686738,
+   "views": 686787,
    "short": false,
    "summary": ""
   },
@@ -574,7 +579,7 @@
    "channel": "Asianometry",
    "published": "2026-11-08T23:00:32+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 205549,
+   "views": 205603,
    "short": false,
    "summary": ""
   },
@@ -596,7 +601,7 @@
    "channel": "Asianometry",
    "published": "2026-11-06T23:00:05+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 18794,
+   "views": 18838,
    "short": true,
    "summary": ""
   },
@@ -607,7 +612,7 @@
    "channel": "Asianometry",
    "published": "2026-11-05T23:00:34+00:00",
    "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-   "views": 12525,
+   "views": 12532,
    "short": true,
    "summary": ""
   },
